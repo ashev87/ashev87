@@ -1,0 +1,23 @@
+market,proj_value_pricing_power_w20,founder_fit_w18,defensibility_w15,buyer_quality_w12,ai_resilience_w10,competition_low_w10,growth_w8,search_demand_w4,ease_entry_w3,weighted_overall_/10,verdict
+M22 Power Platform + AI governance (upper-Mittelstand),9,8,8,9,9,6,7,5,5,7.9,LEAD CANDIDATE - highest value lowest disruption founder-credible
+M11/M12 RAG / Internal AI Assistant (ChatGPT auf eigene Daten),8,8,8,7,7,8,9,6,6,7.6,TOP - underserved DSGVO-aligned high-intent defensible
+M21 DSGVO-compliant / Sovereign AI (horizontal trust wedge),8,8,9,8,8,9,8,5,5,7.9,TOP - blue ocean trust moat EU AI Act tailwind founder-fit
+M7 AI Agents / Agentic AI (productised + vertical),7,9,6,7,7,6,10,7,6,7.2,STRONG - growth + founder skill + open SERPs if verticalised
+M17 Vertical: Steuerberater (tax),8,7,9,8,8,8,7,5,5,7.5,TOP VERTICAL - regulatory moat 203 StGB DATEV Fachkraeftemangel
+M18 Vertical: Kanzleien (law),8,7,8,8,8,7,8,6,5,7.4,STRONG VERTICAL - explicit small-firm gap BRAO moat
+M20 Vertical: Spedition / Logistics,7,9,8,7,8,9,7,4,7,7.5,TOP VERTICAL - blue ocean (diff 2/5) document chaos founder integration fit
+M4 ERP / Odoo + DATEV automation,7,8,7,7,8,7,6,5,6,7.0,STRONG - open niches higher values sticky founder has Odoo
+M2 Workflow automation / n8n,5,9,5,6,6,5,8,8,9,6.5,CHANNEL - best SEO winnability but commoditising; use as lead engine not headline
+M5 Power Automate (Mittelstand),7,9,6,7,8,6,7,6,6,7.0,STRONG SECONDARY - founder depth high value MS funnel
+M1 Business Process Automation (umbrella),6,7,5,7,7,5,7,6,5,6.1,UMBRELLA - too generic standalone
+M10 Enterprise AI / Custom AI dev,7,7,6,8,8,5,9,5,4,6.7,UMBRELLA - where money is but too broad to name
+M16 Vertical: Manufacturing SME,8,6,7,8,7,6,7,4,4,6.8,EXPANSION - larger checks but high credibility bar
+M13 MCP Development,6,8,7,6,7,9,9,3,4,6.7,AUTHORITY PLAY - not a revenue market; thought-leadership wedge
+M19 Vertical: Arztpraxis / Clinics,6,6,6,7,7,4,7,5,5,5.9,CAUTION - phone niche saturated (Doctolib + 10 vendors); only un-productised corners
+M15 Vertical: Handwerk (trades),5,7,6,6,7,4,7,5,6,5.8,CAUTION - real pain but phone-bot wedge crowded; needs sub-vertical/region
+M3 CRM Automation,6,8,5,6,7,5,6,5,6,6.0,ATTACHED SERVICE - not a headline
+M8 Voice AI / Phone Assistants (horizontal),5,6,4,6,6,3,8,6,6,5.3,AVOID AS HEADLINE - SaaS-commoditised; vertical-only
+M14 Generic AI/Automation Consulting,4,7,3,6,5,3,7,6,5,4.9,AVOID - race to the bottom
+M9 AI Chatbots (generic),3,6,3,5,4,3,7,6,7,4.4,AVOID - most commoditised native widgets win
+M6 Google Workspace Automation,5,7,5,5,6,6,5,4,6,5.5,SECONDARY - founder has Apps Script but lower DACH budget vs MS
+M12b Conversational AI (enterprise),5,5,5,7,6,3,8,5,3,5.3,AVOID - consolidated around Cognigy/Parloa

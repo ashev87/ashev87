@@ -1,0 +1,21 @@
+target,type,url_or_channel,why_relevant,priority,effort,DSGVO_vertical_fit,notes
+OMR Reviews,Review platform,omr.com/reviews,German B2B software buyers shortlist here; gets brand in front of decision-makers,P1,Medium,High,Create profile; gather client reviews
+n8n Creator/Expert directory,Vendor directory,n8n.io/ (creator hub),Captures n8n-intent buyers; founder is n8n-native,P1,Low,Medium,Apply as n8n expert/ambassador track
+Make Partner directory,Vendor directory,make.com/en/partners,If pursuing Make work; partner badge = trust,P3,Medium,Medium,Only if Make becomes a focus
+Mittelstand-Digital Zentren,Institutional/referral,mittelstand-digital.de,Free state advisory funnels implementation work; referral + credibility,P1,Medium,High,Position as the implementation layer after free strategy
+Steuerberaterkammer (regional),Association,various Kammer sites,Beachhead vertical; speaking/listing = trust with conservative buyers,P1,High,High,Offer §203-compliant AI workshop
+DAV / regional Anwaltverein,Association,anwaltverein.de,Legal vertical authority + member reach,P2,High,High,Webinar on BRAO-compliant AI
+DSLV / regional Spedition associations,Association,dslv.org,Spedition beachhead; document-automation talk,P1,High,High,Case-study-led talk on Auftragserfassung
+IHK (regional),Institutional,ihk.de,Mittelstand reach; digitalisation events; BAFA/go-digital adjacency,P1,Medium,Medium,Speak/host KI-Automatisierung workshop
+Handwerkskammer (if Handwerk sub-niche),Association,hwk.de,Trades reach if sub-vertical pursued,P3,High,Medium,Only with a focused trade sub-niche
+t3n / Heise / Golem (guest/expert quote),Tech press,t3n.de heise.de,Authority + high-DA backlinks; comment on EU AI Act,P2,High,High,Pitch expert commentary on sovereign AI
+LTO (Legal Tribune Online),Vertical press,lto.de,Legal-tech authority for Kanzlei vertical,P2,High,High,Expert piece on KI in Kanzleien
+Steuerberater trade press (DATEV magazin/Haufe),Vertical press,haufe.de datev.de,Tax vertical authority,P2,High,High,Guest article on DATEV+KI automation
+Gastgewerbe/AHGZ (if hotels pursued),Vertical press,ahgz.de,Hotel vertical (secondary),P3,Medium,Medium,Only if hotels become a focus
+LinkedIn (German B2B),Social/authority,linkedin.com,Fastest authority + inbound channel for solo,P1,Medium-ongoing,High,2-3 posts/week build-in-public
+Reddit r/de r/Selbststaendig r/n8n,Community,reddit.com,Niche community presence + occasional backlinks,P3,Low,Low,Low indexing; relationship not link play
+Guest posts on complementary agencies,Link/referral,various,Non-competing agencies (design/web) refer automation work,P2,Medium,Medium,Reciprocal referral + backlink
+Podcast guesting (Mittelstand/KI),Authority,various DE podcasts,Authority + branded backlinks,P2,Medium,High,Pitch sovereign-AI angle
+Comparison/listicle inclusion (KI-Agenturen lists),Earned placement,various blogs,Appear in "beste KI/n8n Agenturen" roundups competitors use,P2,Medium,Medium,Outreach to listicle authors
+University/Fraunhofer KI events,Institutional,fraunhofer.de,Credibility + manufacturing vertical reach,P3,High,High,Expansion-stage
+Mittelstand-Digital case-study publication,Institutional,mittelstand-digital.de,Publishing a funded case study = strong neutral proof,P2,High,High,Pursue after first vertical case studies

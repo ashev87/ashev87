@@ -1,0 +1,88 @@
+keyword_de,cluster,est_volume_bucket,intent,competition,confidence,buyer_value,recommended_spl_page,priority,serp_note_EST
+KI Beratung,KI-Beratung,High,Commercial,High,Med,Med,Pillar: KI-Automatisierung,P3,Head term; agencies + consultancy listicles dominate
+KI Beratung Mittelstand,KI-Beratung,Med,Commercial,Med,High,High,Pillar: KI-Automatisierung,P1,Mittelstand modifier narrows competition; strong target
+KI Beratung Kosten,KI-Beratung,Low,Commercial,Low,High,High,Pricing/Leistungen page,P1,Bottom-funnel; few good pages; easy win
+KI Berater,KI-Beratung,Med,Commercial,Med,Med,Med,About/Founder page,P2,Person-led searches favor solo experts
+KI Automatisierung Mittelstand,KI-Automatisierung,Med,Commercial,Med,High,High,Pillar: KI-Automatisierung,P1,Core money term; ki-automatix ranks; beatable
+KI Automatisierung Unternehmen,KI-Automatisierung,Med,Commercial,Med,Med,High,Pillar: KI-Automatisierung,P1,Strong hire intent
+KI Einführung Unternehmen,KI-Automatisierung,Low,Commercial,Med,Med,High,Service: KI-Readiness Audit,P2,Project-trigger phrasing
+KI Workshop Unternehmen,KI-Beratung,Low,Commercial,Med,High,Med,Lead magnet: KI-Workshop,P2,Bookable intent; akademie-ki ranks
+KI Potenzialanalyse,KI-Beratung,Very Low,Commercial,Low,Med,High,Service: KI-Potenzialanalyse,P1,Niche consulting-offer term; wide open
+KI Readiness Check Unternehmen,KI-Beratung,Very Low,Commercial,Low,Low,High,Service: KI-Readiness Audit,P1,Emerging offer term; first-mover
+KI Beratung DSGVO konform,DSGVO-AI,Very Low,Commercial,Low,High,High,Pillar: DSGVO-KI,P1,Trust + intent; almost uncontested
+Prozessautomatisierung Beratung,Prozessautomatisierung,Med,Commercial,Med,High,High,Pillar: Prozessautomatisierung,P1,Core money term; beatable
+Prozessautomatisierung Mittelstand,Prozessautomatisierung,Med,Commercial,Med,High,High,Pillar: Prozessautomatisierung,P1,Strong KMU intent; thin pages
+Prozesse automatisieren lassen,Prozessautomatisierung,Low,Transactional,Low,High,High,Pillar: Prozessautomatisierung,P1,lassen = hire intent; thin SERP
+Geschäftsprozesse automatisieren,Prozessautomatisierung,Med,Commercial,Med,Med,Med,Pillar: Prozessautomatisierung,P2,Guides rank
+Prozessautomatisierung Kosten,Prozessautomatisierung,Low,Commercial,Low,High,High,Pricing page,P2,Bottom-funnel; easy win
+Manuelle Prozesse automatisieren,Prozessautomatisierung,Low,Commercial,Low,Med,Med,Blog -> service,P3,Pain-point hook
+Digitalisierung Geschäftsprozesse Beratung,Prozessautomatisierung,Low,Commercial,Med,Med,High,Pillar: Prozessautomatisierung,P2,Förderungs-adjacent (BAFA/go-digital)
+Workflow Automatisierung,n8n-Workflow,Med,Commercial,Med,Med,Med,Pillar: Workflow-Automatisierung,P2,English-German hybrid; broad
+Workflow Automatisierung Agentur,n8n-Workflow,Low,Commercial,Low,High,Med,Pillar: Workflow-Automatisierung,P2,Very beatable
+n8n Agentur,n8n-Workflow,Low,Commercial,Low,High,High,Pillar: n8n-Automatisierung,P1,Exact-match owned but beatable by quality
+n8n Agentur Deutschland,n8n-Workflow,Low,Commercial,Low,High,High,Pillar: n8n-Automatisierung,P1,Tiny pool strong intent; prime target
+n8n Freelancer,n8n-Workflow,Low,Transactional,Low,High,High,About/Founder page,P1,Solo-friendly
+n8n Beratung,n8n-Workflow,Very Low,Commercial,Low,High,High,Pillar: n8n-Automatisierung,P1,Near-empty SERP
+n8n einrichten lassen,n8n-Workflow,Very Low,Transactional,Low,High,High,Service page,P1,Pure hire intent; almost no competition
+n8n Workflows erstellen lassen,n8n-Workflow,Very Low,Transactional,Low,High,High,Service page,P1,Money keyword; wide open
+n8n self-hosted Beratung,DSGVO-AI,Very Low,Commercial,Low,Med,High,Pillar: DSGVO-KI,P1,Differentiator vs Make/Zapier
+n8n Hosting Deutschland,DSGVO-AI,Very Low,Commercial,Low,Med,High,Service: Self-hosted AI,P1,DSGVO/self-host angle
+Make.com Agentur,Make-Workflow,Low,Commercial,Low,High,Med,Pillar: Workflow-Automatisierung,P2,Thin
+Make.com Automatisierung erstellen lassen,Make-Workflow,Very Low,Transactional,Low,High,Med,Service page,P2,Hire intent; Fiverr-dominated beatable
+Make vs n8n,n8n-Workflow,Low,Informational,Low,Med,Low,Comparison page,P2,Top-funnel content magnet
+Zapier Alternative Deutschland,DSGVO-AI,Low,Commercial,Low,Med,Med,Comparison page,P2,DSGVO-driven positioning hook
+No-Code Automatisierung Unternehmen,n8n-Workflow,Low,Commercial,Low,Med,Med,Pillar: Workflow-Automatisierung,P3,Beatable
+Power Automate Beratung,Power-Platform,Med,Commercial,Med,High,High,Pillar: Power-Platform,P1,Beatable on niche
+Power Automate Mittelstand,Power-Platform,Low,Commercial,Low,High,High,Pillar: Power-Platform,P1,NordFlux owns angle; room for more
+Power Automate einrichten lassen,Power-Platform,Very Low,Transactional,Low,High,High,Service page,P1,Hire intent; thin
+Power Automate Flows erstellen lassen,Power-Platform,Very Low,Transactional,Low,High,High,Service page,P1,Money keyword; open
+Power Platform Beratung,Power-Platform,Med,Commercial,Med,Med,High,Pillar: Power-Platform,P2,Partner turf (aonic)
+Power Platform Mittelstand,Power-Platform,Low,Commercial,Low,Med,High,Pillar: Power-Platform,P1,Beatable niche
+Power Apps erstellen lassen,Power-Platform,Low,Transactional,Med,Med,High,Service page,P2,Hire intent; partners present
+Copilot Studio Beratung,Power-Platform,Very Low,Commercial,Low,Med,High,Service: Copilot governance,P1,Emerging; first-mover SEO
+Microsoft 365 Automatisierung,Power-Platform,Low,Commercial,Med,Med,Med,Pillar: Power-Platform,P2,Partner-heavy
+Copilot DSGVO Beratung,DSGVO-AI,Very Low,Commercial,Low,Low,High,Service: Copilot governance,P1,EU Data Boundary wedge; near-empty (Jan 2026 trigger)
+CRM Automatisierung Beratung,CRM-ERP,Low,Commercial,Low,Med,Med,Service: CRM-Automatisierung,P2,Thin; beatable
+CRM Prozesse automatisieren,CRM-ERP,Low,Commercial,Low,Med,Med,Service: CRM-Automatisierung,P3,Good niche
+Odoo Beratung,CRM-ERP,Med,Commercial,Med,High,High,Service: Odoo-Automatisierung,P2,Partner-fragmented; beatable
+Odoo Automatisierung,CRM-ERP,Low,Commercial,Low,High,High,Service: Odoo-Automatisierung,P1,Specific; thin SERP; strong target
+Odoo ERP Mittelstand,CRM-ERP,Low,Commercial,Med,High,High,Service: Odoo-Automatisierung,P2,KMU angle
+ERP Schnittstellen Automatisierung,CRM-ERP,Very Low,Commercial,Low,Med,High,Service: Integrationen,P2,Integration intent; open
+DATEV Automatisierung,Steuerberater-Vertical,Low,Commercial,Low,Med,High,Vertical: Steuerberater,P1,German-specific; good niche; high value
+Buchhaltung automatisieren,Steuerberater-Vertical,Med,Commercial,Med,Med,Med,Vertical: Steuerberater,P2,SaaS-content competition
+KI Agenten erstellen lassen,KI-Agenten,Low,Transactional,Low,High,High,Pillar: KI-Agenten,P1,Money keyword; thin commercial field
+KI Agenten entwickeln lassen,KI-Agenten,Low,Transactional,Low,High,High,Pillar: KI-Agenten,P1,Room for solos
+KI Agenten Beratung,KI-Agenten,Low,Commercial,Low,High,High,Pillar: KI-Agenten,P1,Emerging; near-empty; strong target
+KI Agenten Unternehmen,KI-Agenten,Med,Commercial,Med,Med,High,Pillar: KI-Agenten,P2,novaCapta/lise rank; beatable
+KI Agenten Kosten,KI-Agenten,Very Low,Commercial,Low,High,High,Pricing page,P2,Bottom-funnel; almost empty
+KI Agent Vertrieb,KI-Agenten,Low,Commercial,Low,Med,High,Use-case page,P2,Department use-case pages convert
+KI Agent Kundenservice,KI-Agenten,Low,Commercial,Low,Med,High,Use-case page,P2,Converts well
+KI Agenten DSGVO,DSGVO-AI,Very Low,Commercial,Low,Med,High,Pillar: DSGVO-KI,P1,Trust angle; uncontested
+Chatbot erstellen lassen,Chatbot,Med,Transactional,Med,Med,Low,Service: Chatbot (de-emphasised),P3,Hire intent; agencies + Fiverr; commoditising
+KI Telefonassistent Arztpraxis,Voice-Vertical,Low,Commercial,Low,High,High,Vertical: Arztpraxis,P2,Vertical; high-value thin; but niche crowded
+KI Telefonassistent Handwerk,Voice-Vertical,Low,Commercial,Low,High,Med,Vertical: Handwerk,P3,autarc-type niche; crowding
+Voicebot erstellen lassen,Voice-Vertical,Low,Transactional,Low,High,Med,Service: Voice (component),P3,pexon ranks; thin
+Chatbot DSGVO konform,DSGVO-AI,Low,Commercial,Low,High,Med,Pillar: DSGVO-KI,P2,Trust + intent; beatable
+RAG System Beratung,RAG-Wissen,Very Low,Commercial,Low,High,High,Pillar: Internes-KI-Assistent,P1,Emerging; near-empty; strong target
+RAG Wissensdatenbank,RAG-Wissen,Low,Commercial,Low,High,High,Pillar: Internes-KI-Assistent,P1,Thin
+RAG einführen Unternehmen,RAG-Wissen,Very Low,Commercial,Low,High,High,Pillar: Internes-KI-Assistent,P1,Project intent; open
+Internes KI-Assistent,RAG-Wissen,Low,Commercial,Low,High,High,Pillar: Internes-KI-Assistent,P1,martinsfeld ranks; thin; good target
+KI Wissensmanagement,RAG-Wissen,Low,Commercial,Low,Med,High,Pillar: Internes-KI-Assistent,P2,Beatable
+KI Assistent für Unternehmen,RAG-Wissen,Med,Commercial,Med,Med,High,Pillar: Internes-KI-Assistent,P2,Broader competition
+ChatGPT für eigene Dokumente,RAG-Wissen,Med,Informational,Med,Med,Med,Blog -> Internes-KI-Assistent,P2,High curiosity; SaaS noise
+Eigener KI-Chatbot mit Firmendaten,RAG-Wissen,Low,Commercial,Low,Med,High,Pillar: Internes-KI-Assistent,P1,Pain-point; converts; thin SERP
+RAG DSGVO on-premise KI,DSGVO-AI,Very Low,Commercial,Low,High,High,Pillar: DSGVO-KI,P1,Trust + intent; near-empty
+KI Dokumentenanalyse Unternehmen,Dokumenten-Automatisierung,Low,Commercial,Low,Med,High,Service: Dokumenten-Automatisierung,P1,Use-case intent
+Automatisierte Auftragserfassung,Logistik-Vertical,Very Low,Commercial,Low,Med,High,Vertical: Spedition,P1,Pexon ranks; document chaos pain; open
+Dokumentenextraktion KI,Dokumenten-Automatisierung,Low,Commercial,Low,Med,High,Service: Dokumenten-Automatisierung,P1,Bespoke integration; defensible
+Automatisierung Beratung Mittelstand,Automatisierung-Beratung,Low,Commercial,Low,High,High,Pillar: KI-Automatisierung,P1,Core money term; open; strong target
+KI und Automatisierung Beratung,Automatisierung-Beratung,Low,Commercial,Low,High,High,Homepage,P1,Combines both pillars; positioning sweet spot
+Digitalisierungsberater Förderung,Automatisierung-Beratung,Low,Commercial,Med,High,High,Service: Förderung+Umsetzung,P2,Subsidy-driven; go-digital/BAFA
+Automatisierung Workshop Unternehmen,Automatisierung-Beratung,Low,Commercial,Low,High,Med,Lead magnet,P2,Bookable; thin
+EU AI Act Beratung Mittelstand,DSGVO-AI,Very Low,Commercial,Low,Low,High,Service: EU-AI-Act Audit,P1,Aug 2026 deadline; near-empty; first-mover
+DSGVO konforme KI Mittelstand,DSGVO-AI,Low,Commercial,Low,Med,High,Pillar: DSGVO-KI,P1,Core positioning term; open
+Self-hosted LLM Beratung,DSGVO-AI,Very Low,Commercial,Low,Low,High,Service: Self-hosted AI,P1,Sovereign AI; near-empty; founder-credible
+KI für Steuerberater,Steuerberater-Vertical,Low,Commercial,Med,Med,High,Vertical: Steuerberater,P1,SaaS tools present; no solo integrator
+KI für Kanzleien,Kanzlei-Vertical,Med,Commercial,Med,Med,High,Vertical: Kanzlei,P1,Tool vendors; explicit small-firm gap
+KI für Hausverwaltung,Immobilien-Vertical,Low,Commercial,Med,Med,High,Vertical: Hausverwaltung,P2,Platform vendors; integration gap
+KI für Spedition,Logistik-Vertical,Low,Commercial,Low,Med,High,Vertical: Spedition,P1,Few specialists; blue ocean

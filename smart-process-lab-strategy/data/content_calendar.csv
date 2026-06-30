@@ -1,0 +1,49 @@
+month,week,content_type,title_de,pillar_or_vertical,target_keyword,intent,funnel_stage,cta,priority
+1,1,Lead magnet,EU AI Act Readiness-Checkliste für den Mittelstand,DSGVO-KI,EU AI Act Beratung Mittelstand,Commercial,TOFU->capture,Download -> Audit,P1
+1,2,Pillar page,DSGVO-konforme KI-Automatisierung für den Mittelstand,DSGVO-KI,DSGVO konforme KI Mittelstand,Commercial,MOFU,Audit booking,P1
+1,3,Pillar page,Internes KI-Assistent: ChatGPT auf eigene Daten (DSGVO),Internes-KI-Assistent,Internes KI-Assistent,Commercial,MOFU,Audit booking,P1
+1,4,Blog,Was der EU AI Act 2026 für den Mittelstand bedeutet,DSGVO-KI,EU AI Act Mittelstand,Informational,TOFU,Link to pillar,P2
+2,1,Pillar page,Prozesse automatisieren lassen — Mittelstand,Prozessautomatisierung,Prozesse automatisieren lassen,Transactional,MOFU,Audit booking,P1
+2,2,Landing page,n8n Workflows erstellen lassen,n8n-Workflow,n8n Workflows erstellen lassen,Transactional,BOFU,Quote,P1
+2,3,Pillar page,KI-Agenten erstellen & entwickeln lassen,KI-Agenten,KI Agenten erstellen lassen,Transactional,MOFU,Audit booking,P1
+2,4,Blog,ChatGPT für eigene Dokumente — sicher und DSGVO-konform,Internes-KI-Assistent,ChatGPT für eigene Dokumente,Informational,TOFU,Link to pillar,P2
+3,1,Lead magnet,DSGVO-konforme KI: Entscheider-Leitfaden (PDF),DSGVO-KI,DSGVO konforme KI,Commercial,TOFU->capture,Download -> Audit,P1
+3,2,Comparison,n8n vs Make vs Zapier für den Mittelstand,n8n-Workflow,Make vs n8n,Commercial,MOFU,Audit booking,P1
+3,3,Vertical hub,KI für Spedition & Logistik,Logistik-Vertical,KI für Spedition,Commercial,MOFU,Audit booking,P1
+3,4,Case study,Spedition: Auftragserfassung von 7 Min auf 40 Sek/Beleg,Logistik-Vertical,Automatisierte Auftragserfassung,Commercial,BOFU,Audit booking,P1
+4,1,Pillar page,Microsoft Power Automate Beratung für den Mittelstand,Power-Platform,Power Automate Beratung,Commercial,MOFU,Audit booking,P1
+4,2,Landing page,Self-hosted LLM Beratung — souveräne KI,DSGVO-KI,Self-hosted LLM Beratung,Commercial,MOFU,Audit booking,P1
+4,3,Vertical hub,KI für Steuerberater (DATEV & §203-konform),Steuerberater-Vertical,KI für Steuerberater,Commercial,MOFU,Audit booking,P1
+4,4,Comparison,Zapier Alternative Deutschland: n8n self-hosted (DSGVO),DSGVO-KI,Zapier Alternative Deutschland,Commercial,MOFU,Audit booking,P2
+5,1,Landing page,Power Automate Flows erstellen lassen,Power-Platform,Power Automate Flows erstellen lassen,Transactional,BOFU,Quote,P1
+5,2,Blog,KI-Agenten Use-Cases im Mittelstand: 12 Beispiele,KI-Agenten,KI Agenten Use Cases,Informational,TOFU,Link to pillar,P2
+5,3,Comparison,RAG vs ChatGPT Enterprise für eigene Daten,Internes-KI-Assistent,RAG einführen Unternehmen,Commercial,MOFU,Audit booking,P2
+5,4,Case study,Steuerkanzlei: §203-konformer KI-Wissensassistent,Steuerberater-Vertical,KI für Steuerberater,Commercial,BOFU,Audit booking,P1
+6,1,Lead magnet,KI im Speditionsalltag: 12 Automatisierungen mit ROI,Logistik-Vertical,KI für Spedition,Commercial,TOFU->capture,Download -> Audit,P1
+6,2,Landing page,Copilot Studio Beratung (DSGVO-Governance),DSGVO-KI,Copilot Studio Beratung,Commercial,MOFU,Audit booking,P1
+6,3,Vertical hub,KI für Kanzleien (BRAO-konform),Kanzlei-Vertical,KI für Kanzleien,Commercial,MOFU,Audit booking,P1
+6,4,Blog,Copilot & EU Data Boundary: was Admins jetzt prüfen müssen,DSGVO-KI,Copilot DSGVO Beratung,Informational,MOFU,Link to service,P2
+7,1,Landing page,KI Agenten Kosten — transparenter Überblick,KI-Agenten,KI Agenten Kosten,Commercial,BOFU,Audit booking,P2
+7,2,Service page,Dokumentenextraktion mit KI,Dokumenten-Automatisierung,Dokumentenextraktion KI,Commercial,MOFU,Audit booking,P1
+7,3,Comparison,Harvey/Legora vs individuelle Kanzlei-KI-Lösung,Kanzlei-Vertical,KI für Kanzleien,Commercial,MOFU,Audit booking,P2
+7,4,Case study,Power Platform: Copilot-Adoption im Mittelstand,Power-Platform,Power Platform Mittelstand,Commercial,BOFU,Audit booking,P1
+8,1,Vertical hub,KI für Hausverwaltung,Immobilien-Vertical,KI für Hausverwaltung,Commercial,MOFU,Audit booking,P2
+8,2,Landing page,Odoo Automatisierung & Integration,CRM-ERP,Odoo Automatisierung,Commercial,MOFU,Audit booking,P2
+8,3,Blog,Self-hosted LLM vs OpenAI API: Kosten & Datenschutz,DSGVO-KI,Self-hosted LLM Beratung,Informational,MOFU,Link to pillar,P2
+8,4,Case study,Hausverwaltung: Mieterkommunikation automatisiert,Immobilien-Vertical,KI für Hausverwaltung,Commercial,BOFU,Audit booking,P2
+9,1,Landing page,KI Beratung Mittelstand — Potenzialanalyse,KI-Beratung,KI Beratung Mittelstand,Commercial,MOFU,Audit booking,P1
+9,2,Landing page,Power Automate Beratung München,Power-Platform,Power Automate Beratung München,Commercial,BOFU,Audit booking,P2
+9,3,Blog,DSGVO-konforme KI für Berufsgeheimnisträger (§203/BRAO),DSGVO-KI,KI Beratung DSGVO konform,Informational,MOFU,Link to verticals,P1
+9,4,Case study,Kanzlei: KI-Intake & Dokumentenanalyse BRAO-konform,Kanzlei-Vertical,KI für Kanzleien,Commercial,BOFU,Audit booking,P1
+10,1,Landing page,Prozessautomatisierung Mittelstand — Förderung & Umsetzung,Prozessautomatisierung,Digitalisierungsberater Förderung,Commercial,MOFU,Audit booking,P2
+10,2,Blog,go-digital & BAFA: KI-Projekte fördern lassen,Automatisierung-Beratung,Digitalisierungsberater Förderung,Informational,TOFU,Link to service,P2
+10,3,Pillar refresh,DSGVO-KI Pillar — Update mit neuen Case Studies,DSGVO-KI,DSGVO konforme KI Mittelstand,Commercial,MOFU,Audit booking,P1
+10,4,Case study,Manufacturing SME: RFQ/Angebots-Automatisierung,Manufacturing-Vertical,KI Automatisierung Mittelstand,Commercial,BOFU,Audit booking,P2
+11,1,Landing page,KI Readiness Check Unternehmen,KI-Beratung,KI Readiness Check Unternehmen,Commercial,MOFU,Audit booking,P1
+11,2,Comparison,Managed AI Ops vs Eigenbetrieb: Kosten & Risiko,DSGVO-KI,Self-hosted LLM Beratung,Commercial,MOFU,Audit booking,P2
+11,3,Blog,KI-Agenten im Kundenservice: Praxisleitfaden,KI-Agenten,KI Agent Kundenservice,Informational,TOFU,Link to pillar,P2
+11,4,Case study,Internes KI-Assistent: 80% schnellere Wissenssuche,Internes-KI-Assistent,Internes KI-Assistent,Commercial,BOFU,Audit booking,P1
+12,1,Pillar refresh,Vertical hubs refresh + new ROI data,Verticals,KI für Spedition,Commercial,MOFU,Audit booking,P1
+12,2,Landing page,EU AI Act Beratung Mittelstand (2026 Update),DSGVO-KI,EU AI Act Beratung Mittelstand,Commercial,MOFU,Audit booking,P1
+12,3,Blog,Jahresrückblick: KI im Mittelstand 2026 — was funktioniert hat,DSGVO-KI,KI Automatisierung Mittelstand,Informational,TOFU,Link to pillar,P3
+12,4,Lead magnet,KI-Roadmap-Vorlage für den Mittelstand 2027,KI-Beratung,KI Beratung Mittelstand,Commercial,TOFU->capture,Download -> Audit,P2
