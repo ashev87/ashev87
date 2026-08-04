@@ -1,0 +1,750 @@
+{
+  "document": "syte Report — Konrad-Wolf-Straße 96, 13055 Berlin",
+  "extraction_date": "2026-08-04",
+  "field_count": 68,
+  "fields": [
+    {
+      "field": "document_type",
+      "value": "syte Report (KI-Immobilien-Potenzialanalyse)",
+      "type": "string",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "syte Report",
+      "normalized": "syte_report"
+    },
+    {
+      "field": "report_title",
+      "value": "syte Report - Konrad-Wolf-Straße 96 13055 Berlin",
+      "type": "string",
+      "page": null,
+      "source": "metadata",
+      "confidence": "high",
+      "raw": "syte Report - Konrad-Wolf-Straße 96 13055 Berlin",
+      "normalized": null
+    },
+    {
+      "field": "provider",
+      "value": "syte GmbH",
+      "type": "string",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "syte",
+      "normalized": "syte GmbH"
+    },
+    {
+      "field": "provider_website",
+      "value": "www.syte.ms",
+      "type": "string",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "www.syte.ms",
+      "normalized": "https://www.syte.ms/"
+    },
+    {
+      "field": "producer_software",
+      "value": "pdf-lib",
+      "type": "string",
+      "page": null,
+      "source": "metadata",
+      "confidence": "high",
+      "raw": "pdf-lib (https://github.com/Hopding/pdf-lib)",
+      "normalized": "pdf-lib"
+    },
+    {
+      "field": "creator_software",
+      "value": "@syte-tech/pdf-report-service",
+      "type": "string",
+      "page": null,
+      "source": "metadata",
+      "confidence": "high",
+      "raw": "@syte-tech/pdf-report-service",
+      "normalized": "@syte-tech/pdf-report-service"
+    },
+    {
+      "field": "report_date",
+      "value": "4.8.2026",
+      "type": "date",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Stand 4.8.2026",
+      "normalized": "2026-08-04"
+    },
+    {
+      "field": "creation_timestamp",
+      "value": "2026-08-04 14:35:58 UTC",
+      "type": "date",
+      "page": null,
+      "source": "metadata",
+      "confidence": "high",
+      "raw": "D:20260804143558Z",
+      "normalized": "2026-08-04T14:35:58Z"
+    },
+    {
+      "field": "address_street",
+      "value": "Konrad-Wolf-Straße 96",
+      "type": "string",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Konrad-Wolf-Straße 96",
+      "normalized": "Konrad-Wolf-Straße 96"
+    },
+    {
+      "field": "address_postal_city",
+      "value": "13055 Berlin",
+      "type": "string",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "13055 Berlin",
+      "normalized": "13055 Berlin"
+    },
+    {
+      "field": "postal_code",
+      "value": "13055",
+      "type": "string",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "13055 Berlin",
+      "normalized": "13055"
+    },
+    {
+      "field": "city",
+      "value": "Berlin",
+      "type": "string",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "13055 Berlin",
+      "normalized": "Berlin"
+    },
+    {
+      "field": "kreis",
+      "value": "Berlin",
+      "type": "string",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Kreis Berlin",
+      "normalized": "Berlin"
+    },
+    {
+      "field": "gemeinde",
+      "value": "Berlin",
+      "type": "string",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Gemeinde Berlin",
+      "normalized": "Berlin"
+    },
+    {
+      "field": "parcel_id",
+      "value": "PROPERTY-DEBE11YYH00007uX",
+      "type": "string",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "parcelId=PROPERTY-DEBE11YYH00007uX",
+      "normalized": "DEBE11YYH00007uX",
+      "note": "From embedded syte.ms hyperlinks"
+    },
+    {
+      "field": "flurstueck",
+      "value": "181",
+      "type": "string",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Flurstück 181",
+      "normalized": "181"
+    },
+    {
+      "field": "nutzung",
+      "value": "Wohnbaufläche",
+      "type": "string",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Nutzung Wohnbaufläche",
+      "normalized": "Wohnbaufläche"
+    },
+    {
+      "field": "urban",
+      "value": "nein",
+      "type": "boolean",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Urban nein",
+      "normalized": false
+    },
+    {
+      "field": "erschliessung",
+      "value": "ja",
+      "type": "boolean",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Erschließung ja",
+      "normalized": true
+    },
+    {
+      "field": "grundstuecksflaeche",
+      "value": "592 m²",
+      "type": "number",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Grundstücksfläche 592 m²",
+      "normalized": 592,
+      "unit": "m²"
+    },
+    {
+      "field": "bebaute_flaeche",
+      "value": "125 m²",
+      "type": "number",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Bebaute Fläche 125 m²",
+      "normalized": 125,
+      "unit": "m²"
+    },
+    {
+      "field": "bgf_hauptgebaeude",
+      "value": "303 m²",
+      "type": "number",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "303 m² BGF (Hauptgebäude)",
+      "normalized": 303,
+      "unit": "m²"
+    },
+    {
+      "field": "grz",
+      "value": "0,21",
+      "type": "number",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "GRZ 0,21",
+      "normalized": 0.21
+    },
+    {
+      "field": "grz_1",
+      "value": "0,21",
+      "type": "number",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "GRZ 1 0,21",
+      "normalized": 0.21
+    },
+    {
+      "field": "grz_2",
+      "value": "0,00",
+      "type": "number",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "GRZ 2 0,00",
+      "normalized": 0.0
+    },
+    {
+      "field": "gfz",
+      "value": "0,21",
+      "type": "number",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "GFZ 0,21",
+      "normalized": 0.21
+    },
+    {
+      "field": "bmz",
+      "value": "1,81",
+      "type": "number",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "BMZ 1,81",
+      "normalized": 1.81
+    },
+    {
+      "field": "gebaeudehoehe",
+      "value": "19,1 m",
+      "type": "number",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "19,1 m Gebäudehöhe",
+      "normalized": 19.1,
+      "unit": "m"
+    },
+    {
+      "field": "alter_des_grundstuecks",
+      "value": "1992",
+      "type": "number",
+      "page": 3,
+      "source": "text",
+      "confidence": "medium",
+      "raw": "Alter des Grundstücks 1992",
+      "normalized": 1992,
+      "note": "Ambiguous label — likely parcel-registration year, NOT building year (see needs_review)"
+    },
+    {
+      "field": "energieeffizienzklasse",
+      "value": "H",
+      "type": "string",
+      "page": 5,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Energieeffizienzklasse H",
+      "normalized": "H",
+      "note": "KI-Schätzung (AI estimate)"
+    },
+    {
+      "field": "energiebedarf",
+      "value": "265,3 kWh/m²·a",
+      "type": "number",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Energiebedarf 265,3 kWh/m²·a",
+      "normalized": 265.3,
+      "unit": "kWh/m²·a"
+    },
+    {
+      "field": "gesamtenergiebedarf_jaehrl",
+      "value": "52,6 MWh/a",
+      "type": "number",
+      "page": 3,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Gesamtenergiebedarf jährl. 52,6 MWh/a",
+      "normalized": 52.6,
+      "unit": "MWh/a"
+    },
+    {
+      "field": "pv_ertrag_dach_jaehrl",
+      "value": "10,3 MWh",
+      "type": "number",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "10,3 MWh Pot. PV-Ertrag auf Dach jährl.",
+      "normalized": 10.3,
+      "unit": "MWh"
+    },
+    {
+      "field": "pv_globalstrahlung",
+      "value": "1.055 kWh/m²",
+      "type": "number",
+      "page": 5,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Globalstrahlung 1.055 kWh/m²",
+      "normalized": 1055,
+      "unit": "kWh/m²"
+    },
+    {
+      "field": "pv_dachflaeche",
+      "value": "126 m²",
+      "type": "number",
+      "page": 5,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Dachfläche 126 m²",
+      "normalized": 126,
+      "unit": "m²"
+    },
+    {
+      "field": "pv_peak_leistung",
+      "value": "14 kWp",
+      "type": "number",
+      "page": 5,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Peak-Leistung 14 kWp",
+      "normalized": 14,
+      "unit": "kWp"
+    },
+    {
+      "field": "huellflaeche_grundstueck",
+      "value": "510 m²",
+      "type": "number",
+      "page": 5,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Hüllfläche 510 m²",
+      "normalized": 510,
+      "unit": "m²"
+    },
+    {
+      "field": "fassadenflaeche_grundstueck",
+      "value": "259 m²",
+      "type": "number",
+      "page": 5,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Fassadenfläche 259 m²",
+      "normalized": 259,
+      "unit": "m²"
+    },
+    {
+      "field": "av_verhaeltnis_grundstueck",
+      "value": "0,5",
+      "type": "number",
+      "page": 5,
+      "source": "text",
+      "confidence": "high",
+      "raw": "A/V-Verhältnis 0,5",
+      "normalized": 0.5
+    },
+    {
+      "field": "ki_potenzial_einstufung",
+      "value": "Hohes Potenzial",
+      "type": "string",
+      "page": 6,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Hohes Potenzial",
+      "normalized": "hoch"
+    },
+    {
+      "field": "baupotenzial_bgf_prognose",
+      "value": "1.040 m²",
+      "type": "number",
+      "page": 1,
+      "source": "text",
+      "confidence": "high",
+      "raw": "1.040 m² Baupotenzial (BGF Hauptgebäude)",
+      "normalized": 1040,
+      "unit": "m²",
+      "note": "KI-Prognose total BGF (current 303 + 737 additional)"
+    },
+    {
+      "field": "baupotenzial_bgf_zusaetzlich",
+      "value": "+737 m²",
+      "type": "number",
+      "page": 6,
+      "source": "text",
+      "confidence": "high",
+      "raw": "BGF (Hauptgebäude) aktuell 303 m² + 737 m²",
+      "normalized": 737,
+      "unit": "m²"
+    },
+    {
+      "field": "baupotenzial_bgf_intervall",
+      "value": "+676 bis +1.600 m²",
+      "type": "string",
+      "page": 6,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Min. + 676 m² Max. + 1.600 m²",
+      "normalized": "676..1600 m²"
+    },
+    {
+      "field": "baupotenzial_gfz_gesamt",
+      "value": "1,71",
+      "type": "number",
+      "page": 6,
+      "source": "text",
+      "confidence": "high",
+      "raw": "1,71 + 708 %",
+      "normalized": 1.71
+    },
+    {
+      "field": "baupotenzial_vollgeschosse_gesamt",
+      "value": "4,2",
+      "type": "number",
+      "page": 6,
+      "source": "text",
+      "confidence": "high",
+      "raw": "4,2 + 324 %",
+      "normalized": 4.2
+    },
+    {
+      "field": "baupotenzial_grz1_gesamt",
+      "value": "0,40",
+      "type": "number",
+      "page": 6,
+      "source": "text",
+      "confidence": "high",
+      "raw": "0,40 + 91 %",
+      "normalized": 0.4
+    },
+    {
+      "field": "baupotenzial_bebaute_flaeche_gesamt",
+      "value": "239 m²",
+      "type": "number",
+      "page": 6,
+      "source": "text",
+      "confidence": "high",
+      "raw": "239 m² + 91 %",
+      "normalized": 239,
+      "unit": "m²"
+    },
+    {
+      "field": "gebaeudehoehe_potenzial",
+      "value": "Kein Potenzial",
+      "type": "string",
+      "page": 6,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Gebäudehöhe Kein Potenzial",
+      "normalized": "kein"
+    },
+    {
+      "field": "baujahr_kalkulation",
+      "value": "1953",
+      "type": "number",
+      "page": 13,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Baujahr 1953",
+      "normalized": 1953,
+      "note": "Building year used in the calculation (KI estimate)"
+    },
+    {
+      "field": "baualtersklasse_wohnhaus",
+      "value": "1946 – 1960",
+      "type": "string",
+      "page": 4,
+      "source": "text",
+      "confidence": "high",
+      "raw": "Baualtersklasse 1946 – 1960",
+      "normalized": "1946-1960"
+    },
+    {
+      "field": "residualwert_bestand",
+      "value": "672.748 €",
+      "type": "currency",
+      "page": 16,
+      "source": "table",
+      "confidence": "high",
+      "raw": "Kostenprognose Grundstück 672.748 €",
+      "normalized": 672748.0,
+      "unit": "EUR",
+      "note": "Residual land value — Bestand scenario (max profitable purchase price)"
+    },
+    {
+      "field": "residualwert_nachverdichtung",
+      "value": "533.534 €",
+      "type": "currency",
+      "page": 16,
+      "source": "table",
+      "confidence": "high",
+      "raw": "533.534 €",
+      "normalized": 533534.0,
+      "unit": "EUR",
+      "note": "Residual land value — Nachverdichtung und Sanierung scenario"
+    },
+    {
+      "field": "residualwert_neubau",
+      "value": "78.047 €",
+      "type": "currency",
+      "page": 16,
+      "source": "table",
+      "confidence": "high",
+      "raw": "78.047 €",
+      "normalized": 78047.0,
+      "unit": "EUR",
+      "note": "Residual land value — Neubau scenario"
+    },
+    {
+      "field": "rendite_pa_bestand",
+      "value": "4,35 %",
+      "type": "number",
+      "page": 16,
+      "source": "table",
+      "confidence": "high",
+      "raw": "Rendite p.a. 4,35 %",
+      "normalized": 4.35,
+      "unit": "%"
+    },
+    {
+      "field": "rendite_pa_nachverdichtung",
+      "value": "4,47 %",
+      "type": "number",
+      "page": 16,
+      "source": "table",
+      "confidence": "high",
+      "raw": "4,47 %",
+      "normalized": 4.47,
+      "unit": "%"
+    },
+    {
+      "field": "rendite_pa_neubau",
+      "value": "3,95 %",
+      "type": "number",
+      "page": 16,
+      "source": "table",
+      "confidence": "high",
+      "raw": "3,95 %",
+      "normalized": 3.95,
+      "unit": "%"
+    },
+    {
+      "field": "verkaufspreis_bestand",
+      "value": "672.748 €",
+      "type": "currency",
+      "page": 16,
+      "source": "table",
+      "confidence": "high",
+      "raw": "Verkaufspreis 672.748 €",
+      "normalized": 672748.0,
+      "unit": "EUR"
+    },
+    {
+      "field": "verkaufspreis_nachverdichtung",
+      "value": "3.432.188 €",
+      "type": "currency",
+      "page": 16,
+      "source": "table",
+      "confidence": "high",
+      "raw": "3.432.188 €",
+      "normalized": 3432188.0,
+      "unit": "EUR"
+    },
+    {
+      "field": "verkaufspreis_neubau",
+      "value": "3.645.541 €",
+      "type": "currency",
+      "page": 16,
+      "source": "table",
+      "confidence": "high",
+      "raw": "3.645.541 €",
+      "normalized": 3645541.0,
+      "unit": "EUR"
+    },
+    {
+      "field": "summe_kosten_bestand",
+      "value": "809.857 €",
+      "type": "currency",
+      "page": 14,
+      "source": "table",
+      "confidence": "high",
+      "raw": "Summe 809.857 €",
+      "normalized": 809857.0,
+      "unit": "EUR"
+    },
+    {
+      "field": "summe_kosten_nachverdichtung",
+      "value": "3.458.951 €",
+      "type": "currency",
+      "page": 14,
+      "source": "table",
+      "confidence": "high",
+      "raw": "3.458.951 €",
+      "normalized": 3458951.0,
+      "unit": "EUR"
+    },
+    {
+      "field": "summe_kosten_neubau",
+      "value": "3.996.876 €",
+      "type": "currency",
+      "page": 14,
+      "source": "table",
+      "confidence": "high",
+      "raw": "3.996.876 €",
+      "normalized": 3996876.0,
+      "unit": "EUR"
+    },
+    {
+      "field": "mietertrag_pa_bestand",
+      "value": "35.211 €",
+      "type": "currency",
+      "page": 15,
+      "source": "table",
+      "confidence": "high",
+      "raw": "Summe p.a. 35.211 €",
+      "normalized": 35211.0,
+      "unit": "EUR"
+    },
+    {
+      "field": "mietertrag_pa_nachverdichtung",
+      "value": "145.682 €",
+      "type": "currency",
+      "page": 15,
+      "source": "table",
+      "confidence": "high",
+      "raw": "145.682 €",
+      "normalized": 145682.0,
+      "unit": "EUR"
+    },
+    {
+      "field": "mietertrag_pa_neubau",
+      "value": "157.693 €",
+      "type": "currency",
+      "page": 15,
+      "source": "table",
+      "confidence": "high",
+      "raw": "157.693 €",
+      "normalized": 157693.0,
+      "unit": "EUR"
+    },
+    {
+      "field": "kfw_foerderung_nachverdichtung",
+      "value": "202.500 €",
+      "type": "currency",
+      "page": 15,
+      "source": "table",
+      "confidence": "high",
+      "raw": "Summe KfW-Förderungen 202.500 €",
+      "normalized": 202500.0,
+      "unit": "EUR"
+    },
+    {
+      "field": "grundstueckskosten_ankauf",
+      "value": "672.639 €",
+      "type": "currency",
+      "page": 14,
+      "source": "table",
+      "confidence": "high",
+      "raw": "Grundstückskosten 672.639 €",
+      "normalized": 672639.0,
+      "unit": "EUR"
+    },
+    {
+      "field": "preisbasis",
+      "value": "netto",
+      "type": "string",
+      "page": 13,
+      "source": "text",
+      "confidence": "high",
+      "raw": "* Alle Preise sind Nettopreise",
+      "normalized": "net",
+      "note": "All prices are net (excl. VAT)"
+    }
+  ],
+  "needs_review": [
+    {
+      "field": "alter_des_grundstuecks",
+      "page": 3,
+      "issue": "Three different 'age' values appear: 'Alter des Grundstücks 1992' (p3), 'Baualtersklasse 1946–1960' (p4 Wohnhaus), and 'Baujahr 1953' (p13 calculation). 1992 is most likely the parcel/registration year, not the building year. Kept each verbatim; did not reconcile."
+    },
+    {
+      "field": "pv_monthly_consistency",
+      "page": 3,
+      "issue": "Monthly PV columns reconcile with their headline annual figures (verified): plot 10.304 kWh ≈ 10,3 MWh; Wohnhaus 9.514 ≈ 9.513 kWh; Lagerhalle 791 = 791 kWh. No discrepancy — noted only to document the cross-check."
+    },
+    {
+      "field": "baupotenzial_bgf_intervall",
+      "page": 6,
+      "issue": "KI point estimate for additional BGF is +737 m², but the stated Min/Max interval is +676 / +1.600 m². The point estimate sits at the low end of the interval; this matches the source layout but is worth noting."
+    },
+    {
+      "field": "financial_tables_source",
+      "page": "13-16",
+      "issue": "Pages 13–16 are vector-drawn tables (no PDF table tags, faint/absent ruling lines). Values were reconstructed from the text layer and cross-checked against 200-DPI page renders and internal arithmetic (column sums reconcile). Confidence high, but this is a reconstruction, not a native table export."
+    }
+  ]
+}

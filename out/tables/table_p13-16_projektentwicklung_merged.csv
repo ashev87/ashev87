@@ -1,0 +1,64 @@
+section,field,bestand_basis,bestand,nachverdichtung_sanierung_basis,nachverdichtung_sanierung,neubau_basis,neubau,page
+Bestandsfläche,Grundstücksfläche,,592 m²,,,,,13
+Bestandsfläche,BGF,,303 m²,,,,,13
+Bestandsfläche,Grundfläche,,125 m²,,,,,13
+Bestandsfläche,GRZ 1,,"0,21",,,,,13
+Bestandsfläche,Volumen,,1.076 m³,,,,,13
+Bestandsfläche,Mietfläche,,218 m²,,,,,13
+Bestandsfläche,Mieteinheiten,,3,,,,,13
+Bestandsfläche,Baujahr,,1953,,,,,13
+Neubaufläche,BGF,,,,709 m²,,1.040 m²,13
+Neubaufläche,Grundfläche,,,,114 m²,,239 m²,13
+Neubaufläche,Volumen,,,Faktor 3,2.127 m³,Faktor 3,3.120 m³,13
+Neubaufläche,Mietfläche,,,"BGF Fakt. 0,72",510 m²,"BGF Fakt. 0,72",749 m²,13
+Neubaufläche,Mieteinheiten,,,Pro Einh. 70 m²,7,Pro Einh. 70 m²,10,13
+Neubaufläche,Stellplätze,,,Anzahl 3,90 m²,Anzahl 3,90 m²,13
+Neubaufläche,Tiefgaragenplätze,,,Anzahl 0,0 m²,Anzahl 7,210 m²,13
+Gesamtfläche,BGF,,303 m²,,1.012 m²,,1.040 m²,13
+Gesamtfläche,GRZ 1,,"0,21",,"0,40",,"0,40",13
+Gesamtfläche,Mietfläche,,218 m²,,728 m²,,749 m²,13
+Gesamtfläche,Kostenprognose Grundstück,,672.748 €,,533.534 €,,78.047 €,13
+Kosten (DIN 276 100*),Grundstückskosten,,672.639 €,,672.639 €,,672.639 €,14
+Kosten (DIN 276 100*),Nebenkosten Grundstück,"Faktor 7,5 %",50.448 €,,50.448 €,,50.448 €,14
+Kosten (DIN 276 200*),Herrichten und Erschließen,"€/m² 0,00 €",0 €,"€/m² 20,00 €",11.840 €,"€/m² 20,00 €",11.840 €,14
+Kosten (DIN 276 200*),Rückbau,,,,,€/m³ 30 €,32.280 €,14
+Kosten (DIN 276 300*-400*),Sanierung,,,€/m² 1.500 €,454.500 €,,,14
+Kosten (DIN 276 300*-400*),Herstellung Neubau,,,€/m² 1.800 €,1.276.200 €,€/m² 1.800 €,1.872.000 €,14
+Kosten (DIN 276 500*),Herstellung Außenanlagen,,,"€/m² 132,50 €",34.848 €,"€/m² 132,50 €",34.848 €,14
+Kosten (DIN 276 500*),Herstellung Stellplatz,,,Stk. 4.500 €,13.500 €,Stk. 4.500 €,13.500 €,14
+Kosten (DIN 276 500*),Herstellung Tiefgaragenplatz,,,Stk. 27.500 €,0 €,Stk. 27.500 €,192.500 €,14
+Kosten (DIN 276 700*),Baunebenkosten,,,26 %,465.631 €,26 %,560.812 €,14
+Kosten (DIN 276 700*),Sonstige Kosten,,,10 %,179.089 €,10 %,215.697 €,14
+Kosten,Summe Baukosten,,0 €,,2.435.608 €,,2.933.477 €,14
+Kosten,Finanzierungsdauer,,3 Jahre,,3 Jahre,,3 Jahre,14
+Kosten,Zins,,4 %,,4 %,,4 %,14
+Kosten,Finanzierung Grundstück,,86.770 €,,86.770 €,,86.770 €,14
+Kosten,Finanzierung Baukosten,,,,213.486 €,,253.542 €,14
+Kosten,Vorlast Grundstück,,3.317 €/m²,,993 €/m²,,1.009 €/m²,14
+Kosten,Summe,,809.857 €,,3.458.951 €,,3.996.876 €,14
+Kosten,Kostenprognose Grundstück,,672.748 €,,533.534 €,,78.047 €,14
+Mieterträge,Nettokaltmiete Bestand/saniert,"€/m² 13,46 €",35.211 €,"€/m² 16,47 €",43.086 €,,,15
+Mieterträge,Nettokaltmiete Neubau,,,"€/m² 16,47 €",100.796 €,"€/m² 16,41 €",147.493 €,15
+Mieterträge,Stellplatzmiete,,,€/Stk. 50 €,1.800 €,€/Stk. 50 €,1.800 €,15
+Mieterträge,Tiefgaragenmiete,,,€/Stk. 100 €,0 €,€/Stk. 100 €,8.400 €,15
+Mieterträge,Summe p.a.,,35.211 €,,145.682 €,,157.693 €,15
+Förderungen,Zielnutzung,,,,Wohnen,,,15
+Förderungen,Energieeffizienzhaus (KfW 40 EE/NH),,,37.500 € pro Bestands-Einh.,112.500 €,,,15
+Förderungen,Worst performing building,,,15.000 € pro Bestands-Einh.,45.000 €,,,15
+Förderungen,Serielle Sanierung,,,15.000 € pro Bestands-Einh.,45.000 €,,,15
+Förderungen,Summe KfW-Förderungen,,,,202.500 €,,,15
+Förderungen,Sonst. Förderungen und Zuschüsse,,,,0 €,,0 €,15
+Förderungen,Summe,,,,202.500 €,,0 €,15
+Förderungen,Kostenprognose Grundstück,,672.748 €,,533.534 €,,78.047 €,15
+Rendite,Errechneter Faktor,,23,,"22,4",,"25,3",16
+Rendite,Rendite p.a.,,"4,35 %",,"4,47 %",,"3,95 %",16
+Residualwert,Verkaufspreis,€/m² 3.086 €,672.748 €,€/m² 4.696 €,3.432.188 €,€/m² 4.709 €,3.645.541 €,16
+Residualwert,Verkaufspreis Stellpl. (Oberirdisch),,,€/Stk. 4.500 €,13.500 €,€/Stk. 4.500 €,13.500 €,16
+Residualwert,Verkaufspreis Stellpl. (Tiefgarage),,,€/Stk. 15.000 €,0 €,€/Stk. 15.000 €,105.000 €,16
+Residualwert,Kosten ohne Grundstück,,,,2.446.594 €,,3.187.019 €,16
+Residualwert,Angestrebte Rendite,,,Rendite 10 %,"471,45 €/m²",Rendite 10 %,"486,72 €/m²",16
+Residualwert,Gewinn,,,,343.219 €,,364.554 €,16
+Residualwert,Kostenprognose Grundstück ohne NK,,,,642.375 €,,93.968 €,16
+Residualwert,Nebenkosten und Finanzierung Grundstück,,,,"20,40 %",,"20,40 %",16
+Residualwert,Kostenprognose Grundstück / m²,,"1.136,40 €/m²",,"901,24 €/m²",,"131,84 €/m²",16
+Residualwert,Kostenprognose Grundstück,,672.748 €,,533.534 €,,78.047 €,16

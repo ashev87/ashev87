@@ -1,0 +1,1316 @@
+
+===== PAGE 1 =====
+Transforming Real Estate with AI
+www.syte.ms
+Konrad-Wolf-Straße 96
+13055 Berlin
+Stand 4.8.2026
+303 m²
+BGF (Hauptgebäude)
+0,21
+GFZ
+19,1 m
+Gebäudehöhe
+0,21
+GRZ 1
+1.040 m²
+Baupotenzial (BGF Hauptgebäude)
+10,3 MWh
+Pot. PV-Ertrag auf Dach jährl.
+syte Report
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+
+===== PAGE 2 =====
+Inhalt
+02
+Stammdaten
+04
+Nachhaltigkeitsbewertung
+05
+KI-Bebauungspotenzial
+06
+Expertenkarten
+12
+Projektentwicklungs-Kalkulation
+21
+Quellen
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+01
+
+===== PAGE 3 =====
+Stammdaten - Grundstück
+Grundstück
+BGF (Hauptgebäude)
+GFZ
+Gebäudehöhe
+GRZ 1
+Standort und Umgebung
+Energie
+Pot. PV-Ertrag Distribution mtl. (kWh mtl.)
+Flurstück
+181
+Grundstücksfläche
+592 m²
+Bebaute Fläche
+125 m²
+GRZ
+0,21
+GRZ 2
+0,00
+BMZ
+1,81
+Alter des Grundstücks
+1992
+303 m²
+0,21
+19,1 m
+0,21
+Urban
+nein
+Kreis
+Berlin
+Gemeinde
+Berlin
+Erschließung
+ja
+Nutzung
+Wohnbaufläche
+Energieeffizienzklasse
+Energiebedarf
+265,3 kWh/m²·a
+Gesamtenergiebedarf jährl.
+52,6 MWh/a
+Pot. PV-Ertrag auf Dach jährl.
+10,3 MWh
+203
+259
+741
+1.372
+1.034
+1.707
+1.526
+1.368
+1.048
+618
+242
+186
+Jan.
+Feb.
+Mär.
+Apr.
+Mai.
+Jun.
+Jul.
+Aug.
+Sep.
+Okt.
+Nov.
+Dez.
+H
+© Mapbox © OpenStreetMap
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+02
+
+===== PAGE 4 =====
+Stammdaten - Gebäude
+Wohnhaus
+Pot. PV-Ertrag Distribution mtl. (kWh
+mtl.)
+Lagerhalle, Lagerschuppen,
+Lagerhaus
+Pot. PV-Ertrag Distribution mtl. (kWh
+mtl.)
+Dimensionen
+7,8 × 20,3 × 19,1 m
+Baualtersklasse
+1946 – 1960
+Bauweise
+Offen (Einzelhaus)
+Dachfläche
+112 m²
+Fassadenfläche
+221 m²
+Freie Fassadenfläche
+221 m²
+Hüllfläche
+444 m²
+A/V-Verhältnis
+1
+Gesamtes Volumen
+939 m³
+Energieeffizienzklasse
+Energiebedarf
+265,3 kWh/m²·a
+Gesamtenergiebedarf
+52,6 MWh/a
+Pot. PV-Ertrag auf Dach jährl.
+9.513 kWh
+188
+239
+684
+1.267
+955
+1.575
+1.408
+1.263
+968
+571
+224
+172
+Jan.
+Feb.
+Mär.
+Apr.
+Mai.
+Jun.
+Jul.
+Aug.
+Sep.
+Okt.
+Nov.
+Dez.
+Dimensionen
+3 × 4,8 × 2,7 m
+Baualtersklasse
+–
+Bauweise
+Offen (Einzelhaus)
+Dachfläche
+14 m²
+Fassadenfläche
+38 m²
+Freie Fassadenfläche
+38 m²
+Hüllfläche
+66 m²
+A/V-Verhältnis
+1,9
+Gesamtes Volumen
+135 m³
+Energieeffizienzklasse
+Energiebedarf
+–
+Gesamtenergiebedarf
+–
+Pot. PV-Ertrag auf Dach jährl.
+791 kWh
+15
+20
+57
+105
+80
+132
+118
+105
+80
+47
+18
+14
+Jan.
+Feb.
+Mär.
+Apr.
+Mai.
+Jun.
+Jul.
+Aug.
+Sep.
+Okt.
+Nov.
+Dez.
+H
+© Mapbox © OpenStreetMap
+© Mapbox © OpenStreetMap
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+03
+
+===== PAGE 5 =====
+Nachhaltigkeitsbewertung
+H
+Energieeffizienzklasse H
+KI-Schätzung
+265,3 kWh/m²·a
+Hier sehen Sie einen Überblick über die
+grundstücksbezogenen Nachhaltigkeitsanalysen wie den
+Energiebedarf und das Photovoltaik-Potenzial.
+syte App
+N
+Energiebedarf aller Wohngebäude
+0
+> 250
+Hüllfläche
+510 m²
+Dachfläche
+126 m²
+Fassadenfläche
+259 m²
+A/V-Verhältnis
+0,5
+Pot. PV-Ertrag auf Dach jährl.
+Betrachtung des ges. Grundstücks
+kWh mtl.
+Globalstrahlung
+1.055 kWh/m²
+Dachfläche
+126 m²
+Peak-Leistung
+14 kWp
+10 m
+265,3 kWh/m²·a
+10,3 MWh
+203
+259
+741
+1.372
+1.034
+1.707
+1.526
+1.368
+1.048
+618
+242
+186
+Jan.
+Feb.
+Mär.
+Apr.
+Mai.
+Jun.
+Jul.
+Aug.
+Sep.
+Okt.
+Nov.
+Dez.
+265,3
+© Mapbox © OpenStreetMap
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+04
+
+===== PAGE 6 =====
+KI-Baupotenzial
+Hohes Potenzial
+KI-Prognose
+1.040 m²
+Die syte-KI hat folgendes Bebauungspotenzial ermittelt.
+Die Grafiken zeigen den aktuellen Wert des Bestands
+sowie das zusätzliche Potenzial im oberen Balken. Die
+baurechtlich maximal mögliche Ausnutzung auf diesem
+Grundstück wird jeweils als Intervall (von bis) angegeben.
+Dieses Intervall ist kleiner, je genauer die KI-Vorhersage ist.
+Eine ungenaue Vorhersage entsteht dann, wenn in den
+Trainingsdaten der KI keine oder nur wenig ähnliche
+Grundstücke oder Nachbarschaften vorhanden sind. Da
+wir die KI ständig mit neuen Trainingsdaten verbessern,
+werden Vorhersagen mit der Zeit immer genauer.
+Erhalten Sie alternativ eine Potenzialanalyse von unseren
+Experten. Dort wird das exakte baurechtliche Potenzial
+mithilfe eines Entwurfs durch unsere Architekten ermittelt.
+syte App
+N
+BGF (Hauptgebäude)
+aktuell 303 m²
++ 737 m²
+Aktuell
+303 m²
+Zusätzlich
++ 737 m²
+Min.
++ 676 m²
+Max.
++ 1.600 m²
+GFZ
+aktuell 0,21
++ 1,50
+Aktuell
+0,21
+Zusätzlich
++ 1,50
+Min.
++ 1,11
+Max.
++ 2,63
+Gebäudehöhe
+Kein Potenzial
+Aktuell
+19,1 m
+Zusätzlich
+0
+Min.
+0
+Max.
+0
+Vollgeschosse
+aktuell 1
++ 3,2
+Aktuell
+1
+Zusätzlich
++ 3,2
+Min.
++ 2,8
+Max.
++ 6,5
+Bebaute Fläche Hauptgebäude
+aktuell 125 m²
++ 114 m²
+Aktuell
+125 m²
+Zusätzlich
++ 114 m²
+Min.
++ 155 m²
+Max.
++ 367 m²
+GRZ 1
+aktuell 0,21
++ 0,19
+Aktuell
+0,21
+Zusätzlich
++ 0,19
+Min.
++ 0,26
+Max.
++ 0,62
+10 m
+1.040 m²
++ 244 %
+1,71
++ 708 %
+19,1 m
+4,2
++ 324 %
+239 m²
++ 91 %
+0,40
++ 91 %
+© Mapbox © OpenStreetMap
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+05
+
+===== PAGE 7 =====
+Expertenkarten
+Schwarzplan
+syte App
+N
+Satellitenansicht
+syte App
+N
+10 m
+10 m
+© Mapbox © OpenStreetMap
+© Mapbox © OpenStreetMap
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+06
+
+===== PAGE 8 =====
+Expertenkarten
+GRZ 1
+syte App
+N
+GFZ
+syte App
+N
+10 m
+10 m
+© Mapbox © OpenStreetMap
+© Mapbox © OpenStreetMap
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+07
+
+===== PAGE 9 =====
+Expertenkarten
+BMZ
+syte App
+N
+Gebäudehöhen
+syte App
+N
+10 m
+10 m
+© Mapbox © OpenStreetMap
+© Mapbox © OpenStreetMap
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+08
+
+===== PAGE 10 =====
+Expertenkarten
+Alter der Grundstücke
+syte App
+N
+Baualtersklasse
+syte App
+N
+10 m
+10 m
+© Mapbox © OpenStreetMap
+© Mapbox © OpenStreetMap ©2024 Nexiga GmbH
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+09
+
+===== PAGE 11 =====
+Expertenkarten
+Photovoltaik­potenzial -
+Globalstrahlung jährl.
+syte App
+N
+Tatsächliche Nutzung
+syte App
+N
+10 m
+10 m
+© Mapbox © OpenStreetMap
+© Mapbox © OpenStreetMap
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+10
+
+===== PAGE 12 =====
+Expertenkarten
+KI-Baupotenzial der
+Umgebung
+syte App
+N
+10 m
+© Mapbox © OpenStreetMap
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+11
+
+===== PAGE 13 =====
+* Alle Preise sind Nettopreise
+4.8.2026, Konrad-Wolf-Straße 96, Berlin
+Konrad-Wolf-Straße 96
+592 m²
+303 m²
+125 m²
+0,21
+1.076 m³
+218 m²
+3
+1953
+709 m²
+1.040 m²
+114 m²
+239 m²
+Faktor 3
+2.127 m³
+Faktor 3
+3.120 m³
+BGF Fakt. 0,72
+510 m²
+BGF Fakt. 0,72
+749 m²
+Pro Einh. 70 m²
+7
+Pro Einh. 70 m²
+10
+Anzahl 3
+90 m²
+Anzahl 3
+90 m²
+Anzahl 0
+0 m²
+Anzahl 7
+210 m²
+303 m²
+1.012 m²
+1.040 m²
+0,21
+0,40
+0,40
+218 m²
+728 m²
+749 m²
+Grundstücksfläche
+BGF
+Grundfläche
+GRZ 1
+Volumen
+Mietfläche
+Mieteinheiten
+Baujahr
+BGF
+Grundfläche
+Volumen
+Mietfläche
+Mieteinheiten
+Stellplätze
+Tiefgaragenplätze
+BGF
+GRZ 1
+Mietfläche
+Bestand
+Nachverdichtung und
+Sanierung
+Neubau
+Bestandsfläche
+Neubaufläche
+Gesamtfläche
+672.748 €
+533.534 €
+78.047 €
+Kostenprognose Grundstück
+
+===== PAGE 14 =====
+672.639 €
+672.639 €
+672.639 €
+Faktor 7,5 %
+50.448 €
+50.448 €
+50.448 €
+€/m² 0,00 €
+0 €
+€/m² 20,00 €
+11.840 €
+€/m² 20,00 €
+11.840 €
+€/m³ 30 €
+32.280 €
+€/m² 1.500 €
+454.500 €
+€/m² 1.800 €
+1.276.200 €
+€/m² 1.800 €
+1.872.000 €
+€/m² 132,50 €
+34.848 €
+€/m² 132,50 €
+34.848 €
+Stk. 4.500 €
+13.500 €
+Stk. 4.500 €
+13.500 €
+Stk. 27.500 €
+0 €
+Stk. 27.500 €
+192.500 €
+26 %
+465.631 €
+26 %
+560.812 €
+10 %
+179.089 €
+10 %
+215.697 €
+0 €
+2.435.608 €
+2.933.477 €
+3 Jahre
+3 Jahre
+3 Jahre
+4 %
+4 %
+4 %
+86.770 €
+86.770 €
+86.770 €
+213.486 €
+253.542 €
+3.317 €/m²
+993 €/m²
+1.009 €/m²
+809.857 €
+3.458.951 €
+3.996.876 €
+DIN 276
+100*
+Grundstückskosten
+Nebenkosten
+Grundstück
+DIN 276
+200*
+Herrichten und Erschließen
+Rückbau
+DIN 276
+300* - 400*
+Sanierung
+Herstellung Neubau
+DIN 276
+500*
+Herstellung Außenanlagen
+Herstellung Stellplatz
+Herstellung Tiefgaragenplatz
+DIN 276
+700*
+Baunebenkosten
+Sonstige Kosten
+Summe Baukosten
+Finanzierungsdauer
+Zins
+Finanzierung Grundstück
+Finanzierung Baukosten
+Vorlast Grundstück
+Summe
+Bestand
+Nachverdichtung und
+Sanierung
+Neubau
+Kosten
+672.748 €
+533.534 €
+78.047 €
+Kostenprognose Grundstück
+
+===== PAGE 15 =====
+€/m² 13,46 €
+35.211 €
+€/m² 16,47 €
+43.086 €
+€/m² 16,47 €
+100.796 €
+€/m² 16,41 €
+147.493 €
+€/Stk. 50 €
+1.800 €
+€/Stk. 50 €
+1.800 €
+€/Stk. 100 €
+0 €
+€/Stk. 100 €
+8.400 €
+35.211 €
+145.682 €
+157.693 €
+Wohnen
+37.500 € pro
+Bestands-Einh.
+112.500 €
+15.000 € pro
+Bestands-Einh.
+45.000 €
+15.000 € pro
+Bestands-Einh.
+45.000 €
+202.500 €
+0 €
+0 €
+202.500 €
+0 €
+Nettokaltmiete
+Bestand/saniert
+Nettokaltmiete Neubau
+Stellplatzmiete
+Tiefgaragenmiete
+Summe p.a.
+Zielnutzung
+Energieeffizienzhaus
+(KfW 40 EE/NH)
+Worst performing
+building
+Serielle Sanierung
+Summe KfW-Förderungen
+Sonst. Förderungen und
+Zuschüsse
+Summe
+Bestand
+Nachverdichtung und
+Sanierung
+Neubau
+Mieterträge
+Förderungen
+672.748 €
+533.534 €
+78.047 €
+Kostenprognose Grundstück
+
+===== PAGE 16 =====
+* Alle Preise sind Nettopreise
+Die Kalkulationen sind nach bestem Wissen und größter Sorgfalt erstellt, dennoch stellen die Werte nur eine Einschätzung dar. Die syte GmbH
+schließt jegliche Haftung im Bezug auf die Angaben aus.
+23
+22,4
+25,3
+4,35 %
+4,47 %
+3,95 %
+€/m² 3.086 €
+672.748 €
+€/m² 4.696 €
+3.432.188 €
+€/m² 4.709 €
+3.645.541 €
+€/Stk. 4.500 €
+13.500 €
+€/Stk. 4.500 €
+13.500 €
+€/Stk. 15.000 €
+0 €
+€/Stk. 15.000 €
+105.000 €
+2.446.594 €
+3.187.019 €
+Rendite 10 %
+471,45 €/m²
+Rendite 10 %
+486,72 €/m²
+343.219 €
+364.554 €
+642.375 €
+93.968 €
+20,40 %
+20,40 %
+1.136,40 €/m²
+901,24 €/m²
+131,84 €/m²
+Errechneter Faktor
+Rendite p.a.
+Verkaufspreis
+Verkaufspreis Stellpl.
+(Oberirdisch)
+Verkaufspreis Stellpl.
+(Tiefgarage)
+Kosten ohne Grundstück
+Angestrebte Rendite
+Gewinn
+Kostenprognose Grundstück
+ohne NK
+Nebenkosten und Finanzierung
+Grundstück
+Kostenprognose Grundstück /
+m²
+Bestand
+Nachverdichtung und
+Sanierung
+Neubau
+Rendite
+Residualwert
+672.748 €
+533.534 €
+78.047 €
+Kostenprognose Grundstück
+
+===== PAGE 17 =====
+Glossar
+Bestandsfläche
+BGF
+Tragen Sie hier die Brutto-Grundfläche (BGF) aller bestehenden Hauptanlagen auf dem Grundstück ein. Nebenanlagen wie z.B. Garagen sind
+hier abzuziehen. Aus diesem Wert wird über einen Faktor die Mietfläche geschätzt.
+Die syte-KI ermittelt diesen Wert automatisch aus dem 3D-Volumen bei Kalkulationen, die mit einem Grundstück in syte verknüpft sind.
+Grundfläche
+Tragen Sie hier die Grundfläche aller bestehenden Hauptanlagen auf dem Grundstück ein. Nebenanlagen wie z.B. Garagen sind hier
+abzuziehen.
+Die syte-KI ermittelt diesen Wert automatisch aus dem amtlichen Liegenschaftskataster bei Kalkulationen, die mit einem Grundstück in
+syte verknüpft sind.
+GRZ 1
+Die Grundflächenzahl (GRZ) gibt an, wieviel von dem Grundstück aktuell durch Baumasse überdeckt wird und berechnet sich als Quotient
+aus BGF und Grundstücksfläche.
+Da sich die BGF nur auf Hauptanlagen bezieht, handelt es sich hierbei um die GRZ 1. Die GRZ 1 berechnet sich automatisch aus Grundfläche
+/ Grundstücksfläche.
+Volumen
+Tragen Sie hier das Volumen aller bestehenden Gebäude inklusive Haupt- und Nebenanlagen über einen BGF-Faktor ein. Aus diesem Wert
+werden die Kosten für den Rückbau berechnet.
+Die syte-KI ermittelt diesen Wert automatisch aus dem 3D-Volumen bei Kalkulationen, die mit einem Grundstück in syte verknüpft sind.
+Mietfläche
+Die Mietfläche des Bestands berechnet sich über einen BGF-Faktor.
+Für Wohngebäude ist ein konservativer sinnvoller Faktor 0,72.
+Für Bürogebäude liegt der Faktor bei etwa 0,84.
+Die syte-KI nimmt bei Kalkulationen, die mit einem Grundstück in syte verknüpft sind, immer einen Faktor von 0,72 an.
+Baujahr
+Geben Sie hier das Baujahr oder das Datum der letzten Kernsanierung an.
+Das Baujahr wird genutzt, um den Zustand und damit die Miet- und Verkaufspreise zu schätzen. Außerdem wird das Baujahr genutzt, um
+die Fördermittel zu berechnen.
+Die syte-KI schätzt das Baujahr bei Kalkulationen, die mit einem Grundstück in syte verknüpft sind. Sanierungen kann die KI aktuell noch
+nicht erkennen. Überprüfen Sie diesen Wert und korrigieren ihn ggf.
+Neubaufläche
+BGF
+Tragen Sie hier die Brutto-Grundfläche (BGF) aller neuen Hauptanlagen auf dem Grundstück ein.
+Nebenanlagen wie z.B. Garagen sind hier abzuziehen. Aus diesem Wert wird über einen Faktor die neue Mietfläche geschätzt. Im Fall
+Nachverdichtung ist nur die zusätzliche, neu entstehende BGF anzugeben.
+Die syte-KI ermittelt diesen Wert automatisch aus der Schätzung des Bebauungspotenzials bei Kalkulationen, die mit einem Grundstück in
+syte verknüpft sind.
+Grundfläche
+Tragen Sie hier die Grundfläche aller neuen Hauptanlagen auf dem Grundstück ein.
+Nebenanlagen wie z.B. Garagen sind hier abzuziehen. Im Fall Nachverdichtung ist nur die zusätzliche, neu entstehende Grundfläche
+anzugeben.
+Die syte-KI ermittelt diesen Wert automatisch aus der Schätzung des Bebauungspotenzials bei Kalkulationen, die mit einem Grundstück in
+syte verknüpft sind.
+Volumen
+Tragen Sie hier das Volumen aller neuen Gebäude über einen BGF-Faktor ein.
+Die syte-KI ermittelt diesen Wert automatisch aus der Schätzung des Bebauungspotenzials bei Kalkulationen, die mit einem Grundstück in
+syte verknüpft sind.
+
+===== PAGE 18 =====
+Mietfläche
+Die neue Mietfläche berechnet sich über einen Faktor auf die Neubau-BGF.
+Für Wohngebäude ist ein konservativer sinnvoller Faktor 0,72.
+Für Bürogebäude liegt der Faktor bei etwa 0,84.
+Die syte-KI nimmt bei Kalkulationen, die mit einem Grundstück in syte verknüpft sind, immer einen Faktor von 0,72 an.
+Stellplätze
+Tragen Sie hier alle oberirdischen Stellplätze ein, die benötigt werden.
+Diese werden sowohl in den Kosten berücksichtigt, als auch in der Vermietung. syte gibt Ihnen einige Hilfestellungen in Form von
+Warnungen an.
+Hierbei werden folgende Regelungen angewendet, die von der tatsächlichen Stellplatz-Regelungen abweichen können:
+Angenommene Stellplatzgröße: 30m²
+1/2 Stellplatz je Mieteinheit mit bis zu 50m² Mietfläche
+1 Stellplatz je Mieteinheit mit bis zu 120m² Mietfläche
+2 Stellplätze je Mieteinheit mit über 120m² Mietfläche
+Empfohlene maximale oberirdische Bebauung (Versiegelung) von Gebäuden und Stellplätzen: 60%*
+Die syte-KI nimmt bei verknüpften Kalkulation obigen Regeln an, um die Anzahl der Stellplätze zu schätzen.
+* Sollte sich das Grundstück in einem Kerngebiet befinden, kann die Grenze von 60% ggf. überschritten werden. Dies muss von Ihnen aber selbst
+geprüft werden und wird von syte nicht automatisch angewendet.
+Tiefgaragenplätze
+Tragen Sie hier alle unterirdischen Stellplätze ein, die benötigt werden. Diese werden sowohl in den Kosten berücksichtigt, als auch in der
+Vermietung.
+syte gibt Ihnen einige Hilfestellungen in Form von Warnungen an.
+Hierbei werden folgende Regelungen angewendet, die von der tatsächlichen Stellplatz-Regelungen abweichen können:
+Angenommene Stellplatzgröße: 30 m²
+1/2 Stellplatz je Mieteinheit mit bis zu 50 m² Mietfläche
+1 Stellplatz je Mieteinheit mit bis zu 120 m² Mietfläche
+2 Stellplätze je Mieteinheit mit über 120 m² Mietfläche
+Die syte-KI nimmt bei Kalkulationen, die mit einem Grundstück in syte verknüpft sind, obigen Regeln an, um die Anzahl der Stellplätze zu
+schätzen.
+Im Falle von Nachverdichtung werden keine Tiefgaragenplätze vorgeschlagen, da es schwierig sein kann, diese unter dem Bestand zu
+errichten.
+Kosten
+Grundstückskosten
+Hier sind die Grundstückskosten für den Ankauf einzutragen. Bei Kalkulationen, die mit einem Grundstück in syte verknüpft sind, wird hier
+der aktuelle Marktpreis automatisch vorausgefüllt. Im Gegenzug dazu wird die am Ende ausgewiesene Kostenprognose Grundstück durch
+den Residualwert berechnet und gibt den maximal möglichen Kaufpreis an, bis zu dem sich das Grundstück mit Zielrendite profitabel
+entwickeln lässt.
+Die automatisch ermittelten Marktpreise beziehen wir von unserem Partner PriceHubble. Diese werden ermittelt für eine
+Eigentumswohnung mit der oben angegebenen Wohnungsgröße (Mietfläche).
+Dabei wird eine normale Ausstattung für Bad, Küche, Bodenbelag und Fenster angenommen.
+Im Bestand wird ein gemäß des Gebäudealters gut gepflegter Zustand angenommen.
+Die sanierte Fläche wird als neuwertig saniert angenommen.
+Nebenkosten Grundstück
+Initial enthalten in den Grundstücksnebenkosten (Änderungen in der App werden nicht übernommen)
+Grunderwerbssteuer
+6,5 %
+Notar- und Gerichtskosten
+1,0 %
+Grundbucheintrag
+0,5 %
+abhängig vom Bundesland
+Baunebenkosten
+Initial enthalten in den Baunebenkosten (Änderungen in der App werden nicht übernommen)
+*
+*
+
+===== PAGE 19 =====
+Bauherrenaufgaben
+5,0 %
+Projektsteuerung
+3,0 %
+Architekten & Ingenieure
+15,0 %
+Genehmigungsgebühren
+1,5 %
+Gutachten, Rechts- & Steuerberatung
+1,0 %
+Sonstiges
+0,5 %
+Mieterträge
+Nettokaltmiete Bestand
+Hier ist die Nettokaltmiete für den Bestand einzutragen (Achtung, auch für Wohnen die Preise unbedingt Netto angeben).
+In der Spalte "Nachverdichtung und Sanierung" ist die Nettokaltmiete für den sanierten Bestand anzugeben.
+Die automatisch ermittelten Preise beziehen wir von unserem Partner PriceHubble. Diese werden ermittelt für eine 70 m²
+Eigentumswohnung.
+Dabei wird eine normale Ausstattung für Bad, Küche, Bodenbelag und Fenster angenommen. Im Bestand wird ein gemäß des
+Gebäudealters gut gepflegter Zustand angenommen.
+Die sanierte Fläche wird als neuwertig saniert angenommen.
+Nettokaltmiete Neubau
+Hier ist die Nettokaltmiete für den Neubau einzutragen (Achtung, auch für Wohnen die Preise unbedingt in netto angeben).
+In der Spalte "Nachverdichtung und Sanierung" ist die Nettokaltmiete für die Nachverdichtung oder Aufstockung anzugeben, nicht für den
+sanierten Bestand.
+Die automatisch ermittelten Preise beziehen wir von unserem Partner PriceHubble. Diese werden ermittelt für eine neue
+Eigentumswohnung mit der oben angegebenen Wohnungsgröße (Mietfläche).
+Dabei wird eine normale Ausstattung für Bad, Küche, Bodenbelag und Fenster angenommen.
+Förderungen
+Zielnutzung
+Die Zielnutzung Gewerbe hat andere Förderkonditionen als Wohnen.
+Energieeffizienzhaus (KfW 40 EE/NH)
+Die KfW-Förderungen für die Sanierung von Bestandsgebäuden unterscheiden sich je nach Nutzung.
+Wohnen - Haus und Wohnung energieeffizient sanieren
+Gefördert wird durch den KfW Kredit 261 die Sanierung zum Effizienzhaus durch einen zinsgünstigen Kredit mit Tilgungszuschuss.
+In dieser Kalkulation wird davon ausgegangen, dass die Sanierung zum Effizienzhaus 40 Erneuerbare-Energien-Klasse führt, für das der
+höchste Tilgungszuschuss von 25% von maximal 150.000€ Sanierungskosten je Wohneinheit gilt.
+Details zum Förderprogramm finden Sie auf der Website der KfW.
+Gewerbe - Nichtwohngebäude energieeffizient sanieren
+Gefördert wird durch den KfW Kredit 263 die Sanierung zum Effizienzgebäude durch einen zinsgünstigen Kredit mit Tilgungszuschuss.
+This calculation assumes that the renovation leads to an Efficiency Building 40 Renewable Energy Class or Sustainability Class, for which
+the highest repayment subsidy of 25% of eligible costs applies.
+The eligible costs amount to 2,000 euros per square meter of net floor area (which syte estimates at 85% of the BGF) - a maximum of 10
+million euros per project in total.
+Details zum Förderprogramm finden Sie auf der Website der KfW.
+Zinsvergünstigungen werden aktuell nicht berücksichtigt.
+Worst performing building
+Als WPB gelten sowohl Wohn- als auch Nichtwohngebäude, die hinsichtlich des energetischen Sanierungszustands zu den schlechtesten
+25 % der Gebäude in Deutschland gehören. Wenn das Gebäude 1957 oder früher gebaut wurde, rechnet syte den WPB-Bonus mit ein. Bitte
+beachten Sie, dass mindestens 75% der Außenfläche dabei nicht saniert sein dürfen.
+Der Worst performing building Bonus liefert einen zusätzlichen Tilgungszuschuss von 10%. Wird außerdem der Bonus für die serielle
+Sanierung gewährt, reduziert sich der Bonus für die serielle Sanierung auf 10%.
+
+===== PAGE 20 =====
+Serielle Sanierung
+Als serielle Sanierungen werden energetische Gebäudesanierungen bezeichnet, die mithilfe von modular vorgefertigten Elementen
+durchgeführt werden.
+Das können Dämmelemente für Fassaden und Dächer sein – aber auch Teile der Anlagentechnik wie zum Beispiel Wärmepumpenmodule.
+Diese Elemente können im Vergleich zu herkömmlichen Baumaterialien vor Ort mit deutlich reduziertem zeitlichen Aufwand montiert
+werden.
+Das Wort „Seriell" bezieht sich hier also nicht auf die Sanierung selbst, sondern auf das Herstellungsverfahren der verwendeten
+Materialien.
+Der Bonus Serielles Sanieren gilt nur für Wohngebäude und liefert einen zusätzlichen Tilgungszuschuss von 15% von maximal 150.000€
+Sanierungskosten je Wohneinheit.
+Wird zudem der „Worst Performing Building"-Bonus gewährt, reduziert sich der Bonus für die serielle Sanierung auf 10%.
+Residualwert
+Verkaufspreis
+Hier ist der Netto Verkaufspreis einzutragen (Achtung, auch für Wohnen die Preise unbedingt Netto angeben).
+In der Spalte "Nachverdichtung und Sanierung" ist eine Mischkalkulation für die sanierte Fläche und die Nachverdichtung bzw. die
+Aufstockung anzusetzen.
+Die automatisch ermittelten Preise beziehen wir von unserem Partner PriceHubble. Diese werden ermittelt für eine 70 m²
+Eigentumswohnung.
+Dabei wird eine normale Ausstattung für Bad, Küche, Bodenbelag und Fenster angenommen.
+Im Bestand wird ein gemäß des Gebäudealters gut gepflegter Zustand angenommen.
+Die sanierte Fläche wird als neuwertig saniert angenommen.
+Verkaufspreis Stellplätze
+Der voreingestellte Verkaufspreis ist deutschlandweit einheitlich und nicht auf die lokale Marktsituation oder Lage angepasst.
+
+===== PAGE 21 =====
+Quellen
+Deutschland
+Lizenz: Vervielfältigung und Verbreitung mit Quellenangabe
+© Herausgebergemeinschaft Statistische Ämter des Bundes und der Länder (Destatis) 2023: Alle politisch selbständigen Gemeinden mit
+ausgewählten Merkmalen am 31.12.2022, URL
+Lizenz: dl-by-de/2.0
+© GeoBasis-DE / BKG 2023 (Daten verändert): Verwaltungsgebiete 1:5 000 000, Stand 01.01. (VG5000 01.01.), URL
+Lizenz: AGB der Bundesanstalt für Geowissenschaften und Rohstoffe (BGR)
+Ackerbauliches Ertragspotential der Böden in Deutschland 1:1.000.000, Datenquelle: SQR1000 V1.0, © BGR, Hannover, 2013., URL
+Lizenz: Nutzungsbestimmungen für die Bereitstellung von Geodaten des Bundes
+© WasserBLIcK/BfG und Zuständige Behörden der Länder, 2024: Überflutungstiefen Deutschland, URL
+Lizenz: cc-by/4.0
+© European Environment Agency (EEA): Nationally designated areas, URL
+Baden-Württemberg
+Lizenz: dl-by-de/2.0
+LGL-BW 2024, www.lgl-bw.de: ALKIS NOrA, URL
+LGL-BW 2024, www.lgl-bw.de: 3D-Gebäudemodell LoD2, URL
+LGL-BW, www.lgl-bw.de: Hauskoordinaten, URL
+LGL-BW, www.lgl-bw.de: Laserscandaten Baden-Württemberg, URL
+Geoportal Raumordnung BW: XPlanung BPL RP Freiburg, URL
+Geoportal Raumordnung BW: XPlanung BPL RP Karlsruhe, URL
+Geoportal Raumordnung BW: XPlanung BPL RP Tübingen, URL
+Lizenz: Keine Zugriffsbeschränkungen
+Städte und Gemeinden in Baden-Württemberg: Datensatzserie INSPIRE BPL, URL
+Bayern
+Lizenz: cc-by/4.0
+Bayerische Vermessungsverwaltung, www.geodaten.bayern.de: 3D-Gebäudemodelle (LoD2), URL
+Bayerische Vermessungsverwaltung, www.geodaten.bayern.de: ALKIS®-Tatsächliche Nutzung (TN), URL
+Bayerische Vermessungsverwaltung, www.geodaten.bayern.de: Laserdaten, URL
+© Stadt Nürnberg: Bebauungspläne in Kraft, URL
+Lizenz: Nutzungsbedingungen FS-BY
+© Geobasisdaten: Bayerische Vermessungsverwaltung 2025: ALKIS®-Flurstücke (FS), URL
+Lizenz: dl-by-de/2.0
+© Landeshauptstadt München – opendata.muenchen.de: Bebauungspläne, URL
+© Stadt Passau: Bebauungsplanübersicht, URL
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+21
+
+===== PAGE 22 =====
+Berlin
+Lizenz: dl-by-de/2.0
+Geoportal Berlin Airborne Laserscanning (ALS) Primäre 3D Laserscan-Daten 2023, URL
+Geoportal Berlin: ALKIS Berlin Flurstücke 2023, URL
+Geoportal Berlin: ALKIS Berlin Gebäude 2023, URL
+Geoportal Berlin: ALKIS Berlin Tatsächliche Nutzung 2023, URL
+Geoportal Berlin: Adressen Berlin 2023, URL
+Geoportal Berlin: 3D-Gebäudemodell im Level of Detail 2 2023, URL
+Lizenz: dl-zero-de/2.0
+Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin: Geplante Bodennutzung im INSPIRE-Datenmodell, URL
+Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin: Bebauungsplanverfahren in Berlin, URL
+Brandenburg
+Lizenz: dl-by-de/2.0
+© GeoBasis-DE / LGB: ALKIS Brandenburg Vereinfacht, URL
+© GeoBasis-DE / LGB: ALKIS Brandenburg NAS-konform, URL
+© GeoBasis-DE / LGB: 3D-Gebäude Land Brandenburg, URL
+© GeoBasis-DE / LGB: Laserscandaten Brandenburg, URL
+© GL Berlin-Brandenburg: Rechtswirksame Bebauungspläne, URL
+Bremen
+Lizenz: cc-by/4.0
+Landesamt GeoInformation Bremen geo.bremen.de: ALKIS Liegenschaftskarte Land Bremen, URL
+Landesamt GeoInformation Bremen geo.bremen.de: 3D-Gebäudemodell LoD2, URL
+Landesamt GeoInformation Bremen geo.bremen.de: WFS Bebauungspläne Stadt Bremen, URL
+Lizenz: AGNB, Vermessungs- und Katasteramt Bremen
+© GeoBasis-DE / Landesamt GeoInformation Bremen 2026: Laserscandaten Bremen (Stadt), URL
+Lizenz: AGNB, Vermessungs- und Katasteramt Bremerhaven
+© GeoBasis-DE / Vermessungs- und Katasteramt Bremerhaven 2026: Laserscandaten Bremerhaven, URL
+Hamburg
+Lizenz: dl-by-de/2.0
+© Freie und Hansestadt Hamburg, Landesbetrieb Geoinformation und Vermessung (LGV): ALKIS Hamburg Vereinfacht, URL
+© Freie und Hansestadt Hamburg, Landesbetrieb Geoinformation und Vermessung (LGV): ALKIS Hamburg Inspire, URL
+© Freie und Hansestadt Hamburg, Landesbetrieb Geoinformation und Vermessung (LGV): 3D-Gebäude Hamburg, URL
+© Freie und Hansestadt Hamburg, Amt für Landesplanung und Stadtentwicklung: Xplanungsdaten vereinfacht Hamburg, URL
+© Freie und Hansestadt Hamburg, Behörde für Stadtentwicklung und Wohnen: WFS Bebauungspläne Hamburg, URL
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+22
+
+===== PAGE 23 =====
+Hessen
+Lizenz: Freie Verwendung nach HVGG
+Hessisches Landesamt für Bodenmanagement und Geoinformation (HVBG): ALKIS Hessen Vereinfacht 2023 (Daten verändert), URL
+Hessisches Landesamt für Bodenmanagement und Geoinformation (HVBG): ALKIS Hessen NAS-konform 2023 (Daten verändert), URL
+Hessisches Landesamt für Bodenmanagement und Geoinformation (HVBG): 3D-Gebäudemodelle Hessen 2023 (Daten verändert), URL
+Lizenz: dl-by-de/2.0
+Gemeinde Eppertshausen: Kommunale Boden- und Raumplanung, URL
+Gemeinde Modautal: Kommunale Boden- und Raumplanung, URL
+Gemeinde Münster: Kommunale Boden- und Raumplanung, URL
+Gemeinde Otzberg: Kommunale Boden- und Raumplanung, URL
+Gemeinde Roßdorf: Kommunale Boden- und Raumplanung, URL
+Hochtaunuskreis: Kommunale Boden- und Raumplanung, URL
+Kreis Bergstraße: Kommunale Boden- und Raumplanung, URL
+Kreis Groß-Gerau: Kommunale Boden- und Raumplanung, URL
+Kreisstadt Dietzenbach: Kommunale Boden- und Raumplanung, URL
+Kreisstadt Hofheim am Taunus: Kommunale Boden- und Raumplanung, URL
+Landkreis Limburg-Weilburg: Kommunale Boden- und Raumplanung, URL
+Odenwaldkreis: Kommunale Boden- und Raumplanung, URL
+Rheingau-Taunus-Kreis: Kommunale Boden- und Raumplanung, URL
+Bad Nauheim: Kommunale Boden- und Raumplanung, URL
+Stadt Hanau: Kommunale Boden- und Raumplanung, URL
+Stadt Maintal: Kommunale Boden- und Raumplanung, URL
+Stadt Ober-Ramstadt: Kommunale Boden- und Raumplanung, URL
+Stadt Rüsselsheim am Main: Kommunale Boden- und Raumplanung, URL
+Kreisausschuss des Wetteraukreises: Kommunale Boden- und Raumplanung, URL
+Lizenz: dl-zero-de/2.0
+Weitere Städte und Gemeinden: Bauleitplanung (INSPIRE), URL
+Mecklenburg-Vorpommern
+Lizenz: cc-by/4.0
+© GeoBasis-DE / M-V 2024: ALKIS Mecklenburg-Vorpommern Vereinfacht, URL
+© GeoBasis-DE / M-V 2024: ALKIS Mecklenburg-Vorpommern NAS, URL
+© GeoBasis-DE / M-V 2024: 3D-Gebäudemodell LoD2, URL
+Lizenz: AGNB, Landesamt für innere Verwaltung Mecklenburg-Vorpommern, Amt für Geoinformation, Vermessungs- und Katasterwesen
+GeoBasis-DE / M-V: 2026: Laserscandaten Mecklenburg-Vorpommern, URL
+Lizenz: dl-by-de/2.0
+© Landeshauptstadt Schwerin: Bebauungspläne in der Landeshauptstadt Schwerin, URL
+Niedersachsen
+Lizenz: cc-by/4.0
+Landesamt für Geoinformation und Landesvermessung Niedersachsen (LGLN): ALKIS Niedersachsen Vereinfacht, URL
+Landesamt für Geoinformation und Landesvermessung Niedersachsen (LGLN): 3D-Gebäudemodell LoD2, URL
+Lizenz: dl-by-de/2.0
+Stadt Osnabrück: Bebauungspläne, URL
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+23
+
+===== PAGE 24 =====
+Nordrhein-Westfalen
+Lizenz: dl-by-de/2.0
+Land Nordrhein-Westfalen, Geoinformationszentrum, Information und Technik Nordrhein-Westfalen: Räumliche Pläne nach BauGB, URL
+Regionalverband Ruhr und Kooperationspartner: XPläne im Verbandsgebiet, URL
+Stadt Münster: Bebauungspläne, URL
+Stadt Gelsenkirchen: Bebauungspläne, URL
+Gemeinde Aldenhoven: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Alfter: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Altenberge: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Beelen: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Bönen: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Everswinkel: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Finnentrop: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Gangelt: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Havixbeck: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Heek: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Holzwickede: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Hopsten: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Hövelhof: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Hürtgenwald: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Inden: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Kreuzau: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Ladbergen: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Langenberg: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Langerwehe: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Lienen: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Lotte: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Marienheide: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Merzenich: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Mettingen: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Neuenkirchen: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Niederzier: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Nottuln: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Nörvenich: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Ostbevern: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Rommerskirchen: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Rödinghausen: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Saerbeck: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Schöppingen: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Selfkant: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Steinhagen: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Titz: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Vettweiß: Bauleitplanung / Bebauungsplanübersicht, URL
+Gemeinde Waldfeucht: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Ahaus: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Ahlen: Bauleitplanung / Bebauungsplanübersicht, URL
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+24
+
+===== PAGE 25 =====
+Nordrhein-Westfalen
+Lizenz: dl-by-de/2.0
+Stadt Attendorn: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Bad Salzuflen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Beckum: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Bergheim: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Bergkamen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Bielefeld: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Bochum: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Borgholzhausen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Bornheim: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Brühl: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Coesfeld: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Delbrück: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Dormagen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Drensteinfurt: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Drolshagen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Dülmen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Elsdorf: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Emsdetten: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Enger: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Ennigerloh: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Erftstadt: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Erkelenz: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Euskirchen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Frechen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Fröndenberg/Ruhr: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Geilenkirchen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Geseke: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Gladbeck: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Goch: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Greven: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Grevenbroich: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Gütersloh: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Halle (Westf.): Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Harsewinkel: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Hattingen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Heiligenhaus: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Heimbach: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Heinsberg: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Hennef (Sieg): Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Herten: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Hörstel: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Hückelhoven: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Hürth: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Ibbenbüren: Bauleitplanung / Bebauungsplanübersicht, URL
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+25
+
+===== PAGE 26 =====
+Nordrhein-Westfalen
+Lizenz: dl-by-de/2.0
+Stadt Iserlohn: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Jüchen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Jülich: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Kaarst: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Kamen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Kerpen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Kleve: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Korschenbroich: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Lemgo: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Lengerich: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Lennestadt: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Linnich: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Lippstadt: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Lüdenscheid: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Lüdinghausen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Lünen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Meckenheim: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Meerbusch: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Meinerzhagen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Mettmann: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Neuss: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Nideggen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Ochtrup: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Olpe: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Paderborn: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Pulheim: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Recklinghausen: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Rheinbach: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Rheine: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Rietberg: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Sassenberg: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Schloß Holte-Stukenbrock: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Sendenhorst: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Steinfurt: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Tecklenburg: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Telgte: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Unna: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Velbert: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Verl: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Versmold: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Waltrop: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Warendorf: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Wassenberg: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Wegberg: Bauleitplanung / Bebauungsplanübersicht, URL
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+26
+
+===== PAGE 27 =====
+Nordrhein-Westfalen
+Lizenz: dl-by-de/2.0
+Stadt Werne: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Wesseling: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Wetter (Ruhr): Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Wülfrath: Bauleitplanung / Bebauungsplanübersicht, URL
+Stadt Zülpich: Bauleitplanung / Bebauungsplanübersicht, URL
+Lizenz: cc-by/3.0/de
+Stadt Duisburg: Bebauungspläne, URL
+Lizenz: cc-by-nd/4.0
+Stadt Aachen: Bebauungspläne, URL
+Stadt Wuppertal: Rechtsverbindliche Bebauungspläne, URL
+Lizenz: dl-zero-de/2.0
+Regionalverband Ruhr: Regionaler Datensatz Bebauungsplanübersicht Metropole Ruhr (INSPIRE), URL
+Lizenz: Nutzungsbedingungen für kommunale Geodaten
+Landeshauptstadt Düsseldorf, Vermessungs- und Katasteramt: Baurecht Düsseldorf, URL
+Rheinland-Pfalz
+Lizenz: dl-by-de/2.0
+© GeoBasis-DE / LVermGeoRP 2024: ALKIS Rheinland-Pfalz Vereinfacht, URL
+© GeoBasis-DE / LVermGeoRP 2024: 3D-Gebäudemodell LoD2, URL
+© GeoBasis-DE / LVermGeoRP 2025: Laserscandaten Rheinland-Pfalz, URL
+© GDI-RP, GeoPortal.rlp: Metadaten Bebauungspläne RP, URL
+Saarland
+Lizenz: dl-by-de/2.0
+© GeoBasis-DE / LVGL-SL 2024: ALKIS Saarland Shape, URL
+© GeoBasis-DE / LVGL-SL 2024: 3D-Gebäudemodell LoD2, URL
+© GeoBasis-DE / LVGL-SL 2025: Laserscandaten Saarland, URL
+Lizenz: Keine Zugriffsbeschränkungen
+Städte und Gemeinden im Saarland: Geplante Bodennutzung Bebauungspläne INSPIRE, URL
+Sachsen
+Lizenz: dl-by-de/2.0
+Landesamt für Geobasisinformation Sachsen (GeoSN): ALKIS Freistaat Sachsen Vereinfacht, URL
+Landesamt für Geobasisinformation Sachsen (GeoSN): ALKIS Freistaat Sachsen Inspire, URL
+Landesamt für Geobasisinformation Sachsen (GeoSN): 3D-Gebäude Freistaat Sachsen, URL
+Landesamt für Geobasisinformation Sachsen (GeoSN): Laserscandaten Freistaat Sachsen, URL
+Stadt Chemnitz, Stadtplanungsamt: Bebauungspläne, URL
+Stadt Dresden, Amt für Stadtplanung und Mobilität: Bebauungspläne, URL
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+27
+
+===== PAGE 28 =====
+Sachsen-Anhalt
+Lizenz: dl-by-de/2.0
+© GeoBasis-DE / LVermGeo ST: ALKIS Sachsen-Anhalt Vereinfacht, URL
+© GeoBasis-DE / LVermGeo ST: 3D-Gebäudemodell LoD2, URL
+© GeoBasis-DE / LVermGeo ST: Laserscandaten Sachsen-Anhalt, URL
+© GeoBasis-DE / LVermGeo ST: Geoportal des Landkreises Harz, URL
+Schleswig-Holstein
+Lizenz: cc-by/4.0
+© GeoBasis-DE / LVermGeo SH/CC BY 4.0: ALKIS Schleswig-Holstein Vereinfacht, URL
+© GeoBasis-DE / LVermGeo SH/CC BY 4.0: ALKIS Schleswig-Holstein Inspire, URL
+© Landeshauptstadt Kiel: Bebauungspläne, URL
+Lizenz: dl-by-de/2.0
+© GDI-SH: 3D-Gebäude Schleswig-Holstein, URL
+© Landesamt für Vermessung und Geoinformation Schleswig-Holstein: Planungsdaten, URL
+Thüringen
+Lizenz: dl-by-de/2.0
+© GDI-Th: ALKIS Thüringen Vereinfacht, URL
+© GDI-Th: ALKIS Thüringen NAS, URL
+© GDI-Th: 3D-Gebäude Thüringen, URL
+© GDI-Th: Laserscandaten Thüringen, URL
+© GDI-Th: Downloaddienst kommunaler Geofachdaten, URL
+OSM Data
+Lizenz: Open Data Commons Open Database License (ODbL)
+© OpenStreetMap contributors, URL
+© Geofabrik GmbH and OpenStreetMap contributors, URL
+Gebäudealter
+Lizenz: Proprietärer Datensatz
+© 2024 Nexiga GmbH, URL
+Zensus-Daten
+Lizenz: dl-by-de/2.0
+© Statistisches Bundesamt (Destatis): Zensus 2022, Gebäude mit Wohnraum nach Energieträger der Heizung, URL
+syte Report | Konrad-Wolf-Straße 96, 13055 Berlin
+28
