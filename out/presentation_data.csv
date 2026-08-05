@@ -1,0 +1,49 @@
+Kategorie,Feld,Wert,Einheit,Seite
+Objekt,Adresse,"Konrad-Wolf-Straße 96, 13055 Berlin",,1
+Objekt,Flurstück,181,,3
+Objekt,Parcel-ID,DEBE11YYH00007uX,,1
+Objekt,Stand / Report-Datum,04.08.2026,,1
+Objekt,Nutzung,Wohnbaufläche,,3
+Objekt,Kreis / Gemeinde,Berlin,,3
+Grundstück,Grundstücksfläche,592,m²,3
+Grundstück,Bebaute Fläche,125,m²,3
+Grundstück,BGF (Hauptgebäude),303,m²,3
+Grundstück,GRZ / GRZ 1,"0,21",,3
+Grundstück,GRZ 2,"0,00",,3
+Grundstück,GFZ,"0,21",,3
+Grundstück,BMZ,"1,81",,3
+Grundstück,Gebäudehöhe,"19,1",m,1
+Grundstück,Baujahr (Kalkulation),1953,,13
+Grundstück,Baualtersklasse (Wohnhaus),1946–1960,,4
+Energie,Energieeffizienzklasse,H,,5
+Energie,Energiebedarf,"265,3",kWh/m²·a,3
+Energie,Gesamtenergiebedarf jährl.,"52,6",MWh/a,3
+Energie,PV-Ertrag auf Dach jährl.,"10,3",MWh,1
+Energie,PV Globalstrahlung,1.055,kWh/m²,5
+Energie,PV Peak-Leistung,14,kWp,5
+Energie,PV Dachfläche,126,m²,5
+KI-Baupotenzial,Einstufung,Hohes Potenzial,,6
+KI-Baupotenzial,BGF Potenzial (gesamt),1.040,m²,6
+KI-Baupotenzial,BGF zusätzlich (KI),+737,m²,6
+KI-Baupotenzial,BGF Intervall (min–max),+676 … +1.600,m²,6
+KI-Baupotenzial,BGF Veränderung,+244,%,6
+KI-Baupotenzial,GFZ Potenzial (gesamt),"1,71",,6
+KI-Baupotenzial,Vollgeschosse (gesamt),"4,2",,6
+KI-Baupotenzial,Bebaute Fläche (gesamt),239,m²,6
+KI-Baupotenzial,GRZ 1 (gesamt),"0,40",,6
+Wirtschaftlichkeit – Bestand,Residualwert (Grundstückswert),672.748,€,16
+Wirtschaftlichkeit – Bestand,Rendite p.a.,"4,35",%,16
+Wirtschaftlichkeit – Bestand,Verkaufspreis,672.748,€,16
+Wirtschaftlichkeit – Bestand,Mietertrag p.a.,35.211,€,15
+Wirtschaftlichkeit – Bestand,Gesamtkosten,809.857,€,14
+Wirtschaftlichkeit – Nachverdichtung+Sanierung,Residualwert (Grundstückswert),533.534,€,16
+Wirtschaftlichkeit – Nachverdichtung+Sanierung,Rendite p.a.,"4,47",%,16
+Wirtschaftlichkeit – Nachverdichtung+Sanierung,Verkaufspreis,3.432.188,€,16
+Wirtschaftlichkeit – Nachverdichtung+Sanierung,Mietertrag p.a.,145.682,€,15
+Wirtschaftlichkeit – Nachverdichtung+Sanierung,KfW-Förderungen,202.500,€,15
+Wirtschaftlichkeit – Nachverdichtung+Sanierung,Gesamtkosten,3.458.951,€,14
+Wirtschaftlichkeit – Neubau,Residualwert (Grundstückswert),78.047,€,16
+Wirtschaftlichkeit – Neubau,Rendite p.a.,"3,95",%,16
+Wirtschaftlichkeit – Neubau,Verkaufspreis,3.645.541,€,16
+Wirtschaftlichkeit – Neubau,Mietertrag p.a.,157.693,€,15
+Wirtschaftlichkeit – Neubau,Gesamtkosten,3.996.876,€,14

@@ -1,0 +1,18 @@
+file,karte_name,seite,beschreibung
+00_Titelbild_Luftbild.png,Titelbild (Luftbild/Kontext),1,Cover hero image of the plot and surroundings
+01_Lageplan_Grundstueck.png,Lageplan Grundstück,3,Street/location map with the plot outline
+02_Lageplan_Wohnhaus.png,Lageplan Wohnhaus,4,Locator for the main residential building
+03_Lageplan_Lagerhalle.png,Lageplan Lagerhalle/Lagerschuppen,4,Locator for the storage building
+04_Karte_Energiebedarf_Wohngebaeude.png,Energiebedarf aller Wohngebäude,5,"Heatmap of energy demand per building (scale up to >250 kWh/m²·a; plot 265,3)"
+05_Karte_Grundstueck_Parzellen.png,Grundstück / Parzellen (KI-Baupotenzial-Seite),6,"Cadastral map, Flurstück 181 with neighbouring parcels"
+06_Schwarzplan.png,Schwarzplan,7,Figure-ground plan (black building footprints)
+07_Satellitenansicht.png,Satellitenansicht,7,Satellite/aerial view
+08_Karte_GRZ1.png,GRZ 1 (Grundflächenzahl),8,Site-coverage ratio map
+09_Karte_GFZ.png,GFZ (Geschossflächenzahl),8,Floor-area ratio map
+10_Karte_BMZ.png,BMZ (Baumassenzahl),9,Building-mass index map
+11_Karte_Gebaeudehoehen.png,Gebäudehöhen,9,Building heights map
+12_Karte_Alter_der_Grundstuecke.png,Alter der Grundstücke,10,Plot/parcel age map
+13_Karte_Baualtersklasse.png,Baualtersklasse,10,Building-age-class map (© Nexiga GmbH)
+14_Karte_PV_Globalstrahlung.png,Photovoltaikpotenzial – Globalstrahlung jährl.,11,Annual solar irradiation / PV potential map
+15_Karte_Tatsaechliche_Nutzung.png,Tatsächliche Nutzung,11,Actual land-use map
+16_Karte_KI_Baupotenzial_Umgebung.png,KI-Baupotenzial der Umgebung,12,AI build-potential of the surrounding area
